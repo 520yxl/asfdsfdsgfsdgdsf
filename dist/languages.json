@@ -2,12 +2,12 @@
   {
     "code": "ja",
     "name": "日语",
-    "count": 1769
+    "count": 1770
   },
   {
     "code": "zh-Hans",
     "name": "简体中文",
-    "count": 2519
+    "count": 2520
   },
   {
     "code": "zh-Hant",
@@ -17,11 +17,11 @@
   {
     "code": "en",
     "name": "英语",
-    "count": 14567
+    "count": 14794
   },
   {
     "code": "ko",
     "name": "韩语",
-    "count": 429
+    "count": 432
   }
 ]

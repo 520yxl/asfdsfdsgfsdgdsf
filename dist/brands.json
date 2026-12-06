@@ -35,6 +35,11 @@
     "count": 2
   },
   {
+    "id": "aalok-thakkar",
+    "name": "Aalok Thakkar",
+    "count": 2
+  },
+  {
     "id": "adam-jagosz",
     "name": "Adam Jagosz",
     "count": 1
@@ -47,7 +52,7 @@
   {
     "id": "adobe",
     "name": "Adobe",
-    "count": 454
+    "count": 455
   },
   {
     "id": "adobe-systems-incorporated",
@@ -183,6 +188,11 @@
     "id": "andhrapradesh-society-for-knowledge-networks",
     "name": "Andhrapradesh Society for Knowledge Networks",
     "count": 9
+  },
+  {
+    "id": "andi-rueckel",
+    "name": "Andi Rueckel",
+    "count": 1
   },
   {
     "id": "andrea-kulpas",
@@ -353,6 +363,11 @@
     "id": "balsamiq-srl",
     "name": "Balsamiq SRL",
     "count": 8
+  },
+  {
+    "id": "baocanmou",
+    "name": "BaoCanMou",
+    "count": 1
   },
   {
     "id": "barnbrook-fonts",
@@ -643,6 +658,11 @@
     "id": "corey-hu",
     "name": "Corey Hu",
     "count": 22
+  },
+  {
+    "id": "corm",
+    "name": "corm",
+    "count": 14
   },
   {
     "id": "cossette-communication-inc",
@@ -995,6 +1015,11 @@
     "count": 62
   },
   {
+    "id": "excellent",
+    "name": "Excellent",
+    "count": 32
+  },
+  {
     "id": "ezer-type-house",
     "name": "Ezer Type House",
     "count": 1
@@ -1183,6 +1208,11 @@
     "id": "gesine-todt",
     "name": "Gesine Todt",
     "count": 13
+  },
+  {
+    "id": "getdot",
+    "name": "GetDot",
+    "count": 8
   },
   {
     "id": "github",
@@ -1406,8 +1436,8 @@
   },
   {
     "id": "indestructible-type",
-    "name": "indestructible type",
-    "count": 82
+    "name": "indestructible type*",
+    "count": 84
   },
   {
     "id": "indian-type-foundry",
@@ -1443,6 +1473,11 @@
     "id": "j-rg-drees",
     "name": "Jörg Drees",
     "count": 2
+  },
+  {
+    "id": "jakubfoglar-com",
+    "name": "Jakubfoglar.com",
+    "count": 1
   },
   {
     "id": "james-grieshaber",
@@ -1525,6 +1560,11 @@
     "count": 1
   },
   {
+    "id": "joaquin-keno-vigil",
+    "name": "Joaquin Keno Vigil",
+    "count": 4
+  },
+  {
     "id": "joe-prince",
     "name": "Joe Prince",
     "count": 15
@@ -1578,6 +1618,11 @@
     "id": "jose-nicolas-silva-schwarzenberg",
     "name": "Jose Nicolas Silva Schwarzenberg",
     "count": 2
+  },
+  {
+    "id": "josh-puckett",
+    "name": "Josh Puckett",
+    "count": 1
   },
   {
     "id": "jovanny-lemonad",
@@ -1722,7 +1767,7 @@
   {
     "id": "kil-hyung-jin",
     "name": "Kil Hyung-jin",
-    "count": 10
+    "count": 13
   },
   {
     "id": "kimberly-geswein",
@@ -2130,6 +2175,11 @@
     "count": 1
   },
   {
+    "id": "multiport",
+    "name": "Multiport",
+    "count": 1
+  },
+  {
     "id": "myil",
     "name": "MYIL",
     "count": 18
@@ -2320,6 +2370,11 @@
     "count": 1
   },
   {
+    "id": "open-transit-information",
+    "name": "Open Transit Information",
+    "count": 12
+  },
+  {
     "id": "open-window",
     "name": "Open Window",
     "count": 7
@@ -2405,6 +2460,11 @@
     "count": 270
   },
   {
+    "id": "pandai-education",
+    "name": "Pandai Education",
+    "count": 10
+  },
+  {
     "id": "pangmenzhengdao",
     "name": "",
     "count": 7
@@ -2418,6 +2478,11 @@
     "id": "paratype-ltd",
     "name": "ParaType Ltd",
     "count": 23
+  },
+  {
+    "id": "partech-systems-limited",
+    "name": "Partech Systems Limited",
+    "count": 2
   },
   {
     "id": "patrick-wagesreiter",
@@ -2440,6 +2505,11 @@
     "count": 1
   },
   {
+    "id": "phil-gear",
+    "name": "Phil Gear",
+    "count": 7
+  },
+  {
     "id": "philatype",
     "name": "Philatype",
     "count": 2
@@ -2453,6 +2523,11 @@
     "id": "pkj-l",
     "name": "pkj-l",
     "count": 2
+  },
+  {
+    "id": "planet-renox",
+    "name": "Planet Renox",
+    "count": 4
   },
   {
     "id": "plangothic-project",
@@ -2625,6 +2700,11 @@
     "count": 26
   },
   {
+    "id": "rosmaryn",
+    "name": "Rosmaryn",
+    "count": 3
+  },
+  {
     "id": "rsms",
     "name": "rsms",
     "count": 144
@@ -2633,6 +2713,16 @@
     "id": "ryoichi-tsunekawa",
     "name": "Ryoichi Tsunekawa",
     "count": 2
+  },
+  {
+    "id": "s-bastien-hayez",
+    "name": "Sébastien Hayez",
+    "count": 2
+  },
+  {
+    "id": "s-bastien-hayez-ariel-mart-n-p-rez",
+    "name": "Sébastien Hayez & Ariel Martín Pérez",
+    "count": 1
   },
   {
     "id": "sa3m",
@@ -2738,6 +2828,11 @@
     "id": "sergey-steblina-jovanny-lemonad",
     "name": "Sergey Steblina, Jovanny Lemonad",
     "count": 1
+  },
+  {
+    "id": "shadcn-labs",
+    "name": "Shadcn Labs",
+    "count": 4
   },
   {
     "id": "shanghai-pintu-network-technology-co-ltd",
@@ -3005,6 +3100,11 @@
     "count": 2
   },
   {
+    "id": "the-acari-sans-project-authors",
+    "name": "The Acari Sans Project Authors",
+    "count": 2
+  },
+  {
     "id": "the-argentum-sans-project-authors",
     "name": "The Argentum Sans Project Authors",
     "count": 2
@@ -3033,6 +3133,11 @@
     "id": "the-graphic-ant",
     "name": "The Graphic Ant",
     "count": 1
+  },
+  {
+    "id": "the-katagami-project-authors",
+    "name": "The Katagami Project Authors",
+    "count": 10
   },
   {
     "id": "the-league-of-moveable-type",
@@ -3107,7 +3212,7 @@
   {
     "id": "tokotype",
     "name": "Tokotype",
-    "count": 20
+    "count": 26
   },
   {
     "id": "toneoz",
@@ -3307,7 +3412,7 @@
   {
     "id": "velvetyne-type-foundry",
     "name": "Velvetyne Type Foundry",
-    "count": 50
+    "count": 58
   },
   {
     "id": "vercel-andr-s-briganti-guido-ferreyra",
@@ -3453,6 +3558,11 @@
     "id": "yoondesign-the-korean-tex-society",
     "name": "YoonDesign; The Korean TeX Society",
     "count": 4
+  },
+  {
+    "id": "your-own-font-foundry",
+    "name": "Your Own Font Foundry",
+    "count": 1
   },
   {
     "id": "youshe-design-team",
@@ -3647,7 +3757,7 @@
   {
     "id": "未知品牌",
     "name": "未知品牌",
-    "count": 529
+    "count": 613
   },
   {
     "id": "栗壳字库",
