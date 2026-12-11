@@ -19,7 +19,7 @@
     {
       "code": "en",
       "name": "英语",
-      "count": 14802
+      "count": 14806
     },
     {
       "code": "ko",
@@ -36,7 +36,7 @@
     {
       "code": "Latin",
       "name": "拉丁字母",
-      "count": 14759
+      "count": 14763
     },
     {
       "code": "Hiragana-Katakana",
@@ -71,7 +71,7 @@
     },
     {
       "name": "其他",
-      "count": 9028
+      "count": 9032
     },
     {
       "name": "圆体",
@@ -1121,7 +1121,7 @@
     {
       "id": "cyreal",
       "name": "Cyreal",
-      "count": 28
+      "count": 29
     },
     {
       "id": "cyreal-http-www-cyreal-org",
@@ -1487,6 +1487,11 @@
       "id": "flop-design-ipa-information-technology-promotion-agency-japan",
       "name": "FLOP DESIGN / IPA(Information-technology Promotion Agency, Japan )",
       "count": 1
+    },
+    {
+      "id": "florencia-sisti",
+      "name": "Florencia Sisti",
+      "count": 3
     },
     {
       "id": "florian-karsten",

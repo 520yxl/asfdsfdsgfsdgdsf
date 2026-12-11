@@ -1,10 +1,10 @@
 {
   "source": "google-fonts",
-  "upstream_commit": "0971bed9ebd93c249db44ee5a31ec097da47fe24",
-  "desktop_files": 3925,
-  "unique_blobs": 3924,
-  "added": 3780,
-  "index_count": 14119,
+  "upstream_commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+  "desktop_files": 3929,
+  "unique_blobs": 3928,
+  "added": 3784,
+  "index_count": 14123,
   "formats": [
     "ttf",
     "otf"
