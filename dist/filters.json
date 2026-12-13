@@ -4,7 +4,7 @@
     {
       "code": "ja",
       "name": "日语",
-      "count": 1770
+      "count": 1771
     },
     {
       "code": "zh-Hans",
@@ -14,54 +14,54 @@
     {
       "code": "zh-Hant",
       "name": "繁体中文",
-      "count": 1668
+      "count": 1674
     },
     {
       "code": "en",
       "name": "英语",
-      "count": 14810
+      "count": 15026
     },
     {
       "code": "ko",
       "name": "韩语",
-      "count": 432
+      "count": 450
     }
   ],
   "scripts": [
     {
       "code": "Hebrew",
       "name": "希伯来字母",
-      "count": 962
+      "count": 963
     },
     {
       "code": "Latin",
       "name": "拉丁字母",
-      "count": 14767
+      "count": 14983
     },
     {
       "code": "Hiragana-Katakana",
       "name": "日文假名",
-      "count": 4730
+      "count": 4754
     },
     {
       "code": "Han",
       "name": "汉字",
-      "count": 5248
+      "count": 5286
     },
     {
       "code": "Cyrillic",
       "name": "西里尔字母",
-      "count": 7644
+      "count": 7792
     },
     {
       "code": "Arabic",
       "name": "阿拉伯字母",
-      "count": 588
+      "count": 590
     },
     {
       "code": "Hangul",
       "name": "韩文",
-      "count": 1922
+      "count": 1948
     }
   ],
   "categories": [
@@ -71,7 +71,7 @@
     },
     {
       "name": "其他",
-      "count": 9036
+      "count": 9226
     },
     {
       "name": "圆体",
@@ -79,7 +79,7 @@
     },
     {
       "name": "宋体",
-      "count": 1252
+      "count": 1264
     },
     {
       "name": "手写体",
@@ -95,7 +95,7 @@
     },
     {
       "name": "黑体",
-      "count": 3817
+      "count": 3831
     }
   ],
   "weights": [
@@ -466,12 +466,12 @@
     {
       "id": "adobe",
       "name": "Adobe",
-      "count": 455
+      "count": 456
     },
     {
       "id": "adobe-systems-incorporated",
       "name": "Adobe Systems Incorporated",
-      "count": 17
+      "count": 31
     },
     {
       "id": "agung-rohmat",
@@ -811,7 +811,7 @@
     {
       "id": "belleve-invis",
       "name": "Belleve Invis",
-      "count": 164
+      "count": 184
     },
     {
       "id": "bemby-bantara-narendra-and-made-suatjana",
@@ -1279,6 +1279,11 @@
       "count": 1
     },
     {
+      "id": "dnf-studio",
+      "name": "DNF Studio",
+      "count": 6
+    },
+    {
       "id": "do-font-cpbyes",
       "name": "Do-Font & CPBYes",
       "count": 2
@@ -1426,7 +1431,7 @@
     {
       "id": "evil-martians",
       "name": "Evil Martians",
-      "count": 62
+      "count": 63
     },
     {
       "id": "excellent",
@@ -1731,7 +1736,7 @@
     {
       "id": "hanken-design-co",
       "name": "Hanken Design Co.",
-      "count": 2
+      "count": 6
     },
     {
       "id": "hanmeihutong-xiamen-technology-co-ltd",
@@ -1787,6 +1792,11 @@
       "id": "hss-nanofont",
       "name": "HSS - NANOFONT",
       "count": 1
+    },
+    {
+      "id": "http-blazetype-eu",
+      "name": "http://blazetype.eu",
+      "count": 2
     },
     {
       "id": "http-jjllnn-fr",
@@ -1861,7 +1871,7 @@
     {
       "id": "indestructible-type",
       "name": "indestructible type*",
-      "count": 84
+      "count": 88
     },
     {
       "id": "indian-type-foundry",
@@ -1951,7 +1961,7 @@
     {
       "id": "jens-kutilek",
       "name": "Jens Kutilek",
-      "count": 3
+      "count": 7
     },
     {
       "id": "jetbrains",
@@ -2112,6 +2122,11 @@
       "id": "k99xmas",
       "name": "K99Xmas",
       "count": 1
+    },
+    {
+      "id": "kakao-corporation",
+      "name": "Kakao Corporation",
+      "count": 6
     },
     {
       "id": "kanon-foundry",
@@ -2509,6 +2524,11 @@
       "count": 1
     },
     {
+      "id": "microsoft-corporation",
+      "name": "Microsoft Corporation",
+      "count": 4
+    },
+    {
       "id": "miguel-hernandez",
       "name": "Miguel Hernandez",
       "count": 3
@@ -2657,6 +2677,11 @@
       "id": "natsumi-matsuba",
       "name": "Natsumi Matsuba",
       "count": 1
+    },
+    {
+      "id": "naver-corporation",
+      "name": "NAVER Corporation",
+      "count": 4
     },
     {
       "id": "nbr-bastien-sozeau",
@@ -2959,6 +2984,11 @@
       "count": 2
     },
     {
+      "id": "playbeing",
+      "name": "Playbeing",
+      "count": 43
+    },
+    {
       "id": "plomb-type",
       "name": "Plomb Type",
       "count": 2
@@ -3076,6 +3106,11 @@
     {
       "id": "riccardo-de-franceschi",
       "name": "Riccardo De Franceschi",
+      "count": 2
+    },
+    {
+      "id": "richard-sepsi",
+      "name": "Richard Sepsi",
       "count": 2
     },
     {
@@ -3234,6 +3269,11 @@
       "count": 1
     },
     {
+      "id": "sel-uk-ukur",
+      "name": "Selçuk Çukur",
+      "count": 9
+    },
+    {
       "id": "senty-workshop",
       "name": "Senty Workshop",
       "count": 1
@@ -3281,7 +3321,7 @@
     {
       "id": "sil-global",
       "name": "SIL Global",
-      "count": 48
+      "count": 75
     },
     {
       "id": "sil-international",
@@ -3331,7 +3371,7 @@
     {
       "id": "sora-sagano",
       "name": "Sora Sagano",
-      "count": 21
+      "count": 31
     },
     {
       "id": "sorkin-type",
@@ -3431,6 +3471,11 @@
     {
       "id": "sucaijishi-com",
       "name": "sucaijishi.com",
+      "count": 1
+    },
+    {
+      "id": "sun",
+      "name": "Sun",
       "count": 1
     },
     {
@@ -4181,7 +4226,7 @@
     {
       "id": "未知品牌",
       "name": "未知品牌",
-      "count": 613
+      "count": 667
     },
     {
       "id": "栗壳字库",
