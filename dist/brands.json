@@ -1,5 +1,10 @@
 [
   {
+    "id": "1a23-studio",
+    "name": "1A23 Studio",
+    "count": 18
+  },
+  {
     "id": "2023-luigi-gorlero-collletttivo",
     "name": "© 2023, Luigi Gorlero & Collletttivo",
     "count": 4
@@ -70,6 +75,11 @@
     "count": 3
   },
   {
+    "id": "ahmi-darrow",
+    "name": "Ahmi Darrow",
+    "count": 25
+  },
+  {
     "id": "aidian-fonts",
     "name": "Aidian Fonts",
     "count": 3
@@ -103,6 +113,11 @@
     "id": "alejandro-paul",
     "name": "Alejandro Paul",
     "count": 11
+  },
+  {
+    "id": "alessandro-resch",
+    "name": "Alessandro Resch",
+    "count": 1
   },
   {
     "id": "alessio-laiso",
@@ -153,6 +168,11 @@
     "id": "alina-sava",
     "name": "Alina Sava",
     "count": 1
+  },
+  {
+    "id": "aluck",
+    "name": "aluck",
+    "count": 8
   },
   {
     "id": "amusementclub",
@@ -275,6 +295,11 @@
     "count": 2
   },
   {
+    "id": "anushanga-k-p",
+    "name": "ANUSHANGA K P",
+    "count": 2
+  },
+  {
     "id": "aoife-mooney-type",
     "name": "Aoife Mooney Type",
     "count": 7
@@ -330,6 +355,11 @@
     "count": 6
   },
   {
+    "id": "ashrag-rasheed",
+    "name": "Ashrag Rasheed",
+    "count": 1
+  },
+  {
     "id": "asiasoft-inc",
     "name": "AsiaSoft Inc.",
     "count": 2
@@ -348,6 +378,11 @@
     "id": "atelieranchor",
     "name": "atelierAnchor",
     "count": 3
+  },
+  {
+    "id": "azrast",
+    "name": "Azrast",
+    "count": 1
   },
   {
     "id": "babelstone",
@@ -370,6 +405,11 @@
     "count": 1
   },
   {
+    "id": "barkodyap-com",
+    "name": "barkodyap.com",
+    "count": 24
+  },
+  {
     "id": "barnbrook-fonts",
     "name": "Barnbrook Fonts",
     "count": 1
@@ -387,6 +427,11 @@
   {
     "id": "batsirai-madzonga",
     "name": "Batsirai Madzonga",
+    "count": 1
+  },
+  {
+    "id": "baturay-kocatepe",
+    "name": "Baturay Kocatepe",
     "count": 1
   },
   {
@@ -458,6 +503,11 @@
     "id": "braille-institute",
     "name": "Braille Institute",
     "count": 8
+  },
+  {
+    "id": "brandswot-consultancy",
+    "name": "BRANDSWOT Consultancy",
+    "count": 2
   },
   {
     "id": "brenda-gallo",
@@ -570,6 +620,11 @@
     "count": 33
   },
   {
+    "id": "chaosmos-studio",
+    "name": "Chaosmos Studio",
+    "count": 14
+  },
+  {
     "id": "chengdu-ziku-planet-technology-co-ltd",
     "name": "Chengdu Ziku Planet Technology Co., Ltd.",
     "count": 1
@@ -613,6 +668,11 @@
     "id": "codeman38",
     "name": "CodeMan38",
     "count": 2
+  },
+  {
+    "id": "collletttivo",
+    "name": "Collletttivo",
+    "count": 22
   },
   {
     "id": "colophon-foundry",
@@ -840,6 +900,11 @@
     "count": 2
   },
   {
+    "id": "dev-chauhan",
+    "name": "Dev Chauhan",
+    "count": 2
+  },
+  {
     "id": "dharma-type",
     "name": "Dharma Type",
     "count": 2
@@ -972,7 +1037,7 @@
   {
     "id": "ek-type",
     "name": "Ek Type",
-    "count": 78
+    "count": 80
   },
   {
     "id": "element-type",
@@ -1003,6 +1068,11 @@
     "id": "ershou-xiaoxi-press",
     "name": "Ershou Xiaoxi Press",
     "count": 2
+  },
+  {
+    "id": "ertekin-erdin",
+    "name": "Ertekin Erdin",
+    "count": 3
   },
   {
     "id": "etcetera-type-co",
@@ -1200,6 +1270,11 @@
     "count": 20
   },
   {
+    "id": "fungi-type",
+    "name": "Fungi Type",
+    "count": 8
+  },
+  {
     "id": "fuzzimo",
     "name": "fuzzimo",
     "count": 1
@@ -1238,6 +1313,11 @@
     "id": "github-inc-subsidiary-of-microsoft-corporation",
     "name": "GitHub, Inc., Subsidiary of Microsoft Corporation",
     "count": 2
+  },
+  {
+    "id": "glyphline",
+    "name": "Glyphline",
+    "count": 1
   },
   {
     "id": "google",
@@ -1402,7 +1482,7 @@
   {
     "id": "hubert-and-fischer",
     "name": "Hubert and Fischer",
-    "count": 18
+    "count": 20
   },
   {
     "id": "hubert-and-fischer-nan",
@@ -1438,6 +1518,11 @@
     "id": "hypertype",
     "name": "hypertype",
     "count": 11
+  },
+  {
+    "id": "ian-lawton",
+    "name": "Ian Lawton",
+    "count": 1
   },
   {
     "id": "ibm",
@@ -2055,6 +2140,11 @@
     "count": 1
   },
   {
+    "id": "mark-lloyd",
+    "name": "Mark Lloyd",
+    "count": 8
+  },
+  {
     "id": "martin-sommaruga",
     "name": "Martin Sommaruga",
     "count": 6
@@ -2160,9 +2250,14 @@
     "count": 3
   },
   {
+    "id": "monoproxy",
+    "name": "monoproxy",
+    "count": 1
+  },
+  {
     "id": "monotype-imaging-inc",
     "name": "Monotype Imaging Inc.",
-    "count": 383
+    "count": 395
   },
   {
     "id": "monotype-imaging-inc-delve-fonts-llc",
@@ -2272,7 +2367,7 @@
   {
     "id": "nbr-bastien-sozeau",
     "name": "NBR — Bastien Sozeau",
-    "count": 3
+    "count": 5
   },
   {
     "id": "ndiscover",
@@ -2288,6 +2383,11 @@
     "id": "neelakash-kshetrimayum",
     "name": "Neelakash Kshetrimayum",
     "count": 4
+  },
+  {
+    "id": "neople-inc",
+    "name": "NEOPLE Inc.",
+    "count": 1
   },
   {
     "id": "nermin-kahrimanovic",
@@ -2318,6 +2418,11 @@
     "id": "niepodlegla-2018",
     "name": "NIEPODLEGLA 2018",
     "count": 2
+  },
+  {
+    "id": "niniglyphs",
+    "name": "Niniglyphs",
+    "count": 20
   },
   {
     "id": "nipponia",
@@ -2505,6 +2610,11 @@
     "count": 7
   },
   {
+    "id": "paper-design",
+    "name": "Paper Design",
+    "count": 1
+  },
+  {
     "id": "paperwaveovo",
     "name": "PaperWaveOvO",
     "count": 1
@@ -2513,6 +2623,11 @@
     "id": "paratype-ltd",
     "name": "ParaType Ltd",
     "count": 23
+  },
+  {
+    "id": "paraula",
+    "name": "Paraula",
+    "count": 3
   },
   {
     "id": "partech-systems-limited",
@@ -2537,6 +2652,16 @@
   {
     "id": "pavel-emelyanov-and-jovanny-lemonad",
     "name": "Pavel Emelyanov and Jovanny Lemonad",
+    "count": 1
+  },
+  {
+    "id": "pavlo-kilko",
+    "name": "Pavlo Kilko",
+    "count": 7
+  },
+  {
+    "id": "pear-type-foundry",
+    "name": "Pear Type Foundry",
     "count": 1
   },
   {
@@ -2572,7 +2697,7 @@
   {
     "id": "playbeing",
     "name": "Playbeing",
-    "count": 43
+    "count": 45
   },
   {
     "id": "plomb-type",
@@ -2605,6 +2730,11 @@
     "count": 5
   },
   {
+    "id": "pushpananda-ekanayake",
+    "name": "Pushpananda Ekanayake",
+    "count": 3
+  },
+  {
     "id": "pyj-typolab-inc",
     "name": "PYJ&TYPOLAB Inc.",
     "count": 2
@@ -2613,6 +2743,11 @@
     "id": "qianqian-fang",
     "name": "Qianqian Fang",
     "count": 2
+  },
+  {
+    "id": "qr-type",
+    "name": "QR Type",
+    "count": 1
   },
   {
     "id": "quote-unquote-apps",
@@ -2652,6 +2787,11 @@
   {
     "id": "ramega",
     "name": "Ramega",
+    "count": 2
+  },
+  {
+    "id": "ran-nisim",
+    "name": "Ran Nisim",
     "count": 2
   },
   {
@@ -2753,6 +2893,11 @@
     "id": "rsms",
     "name": "rsms",
     "count": 144
+  },
+  {
+    "id": "ryan-oksenhorn",
+    "name": "Ryan Oksenhorn",
+    "count": 1
   },
   {
     "id": "ryoichi-tsunekawa",
@@ -2957,7 +3102,7 @@
   {
     "id": "sora-sagano",
     "name": "Sora Sagano",
-    "count": 31
+    "count": 47
   },
   {
     "id": "sorkin-type",
@@ -3007,7 +3152,7 @@
   {
     "id": "stefan-schmidt-art",
     "name": "Stefan Schmidt Art",
-    "count": 4
+    "count": 16
   },
   {
     "id": "steinberg-media-technologies-gmbh",
@@ -3130,6 +3275,11 @@
     "count": 1
   },
   {
+    "id": "tamir-pomerantz",
+    "name": "Tamir Pomerantz",
+    "count": 9
+  },
+  {
     "id": "tanukifont",
     "name": "TanukiFont",
     "count": 9
@@ -3138,6 +3288,11 @@
     "id": "tanukizamurai",
     "name": "Tanukizamurai",
     "count": 14
+  },
+  {
+    "id": "tasgeel-press-dba-of-tasgeel-mediaworks-llc",
+    "name": "Tasgeel Press (DBA of Tasgeel MediaWorks LLC)",
+    "count": 1
   },
   {
     "id": "tavatake",
@@ -3152,12 +3307,17 @@
   {
     "id": "tharique-azeez",
     "name": "Tharique Azeez",
-    "count": 2
+    "count": 4
   },
   {
     "id": "the-acari-sans-project-authors",
     "name": "The Acari Sans Project Authors",
     "count": 2
+  },
+  {
+    "id": "the-arclight-project-authors",
+    "name": "The Arclight Project Authors",
+    "count": 1
   },
   {
     "id": "the-argentum-sans-project-authors",
@@ -3172,6 +3332,11 @@
   {
     "id": "the-crud-factory-la-rubejplenigejo",
     "name": "The Crud Factory / La Rubejplenigejo",
+    "count": 1
+  },
+  {
+    "id": "the-fjellrune-project-authors",
+    "name": "The Fjellrune Project Authors",
     "count": 1
   },
   {
@@ -3205,6 +3370,11 @@
     "count": 1
   },
   {
+    "id": "the-letterwell-project-authors",
+    "name": "The Letterwell Project Authors",
+    "count": 4
+  },
+  {
     "id": "the-miranda-sans-project",
     "name": "The Miranda Sans Project",
     "count": 2
@@ -3220,14 +3390,39 @@
     "count": 1
   },
   {
+    "id": "the-rondel-project-authors",
+    "name": "The Rondel Project Authors",
+    "count": 3
+  },
+  {
     "id": "the-rpeair",
     "name": "The Rpeair",
     "count": 2
   },
   {
+    "id": "the-solvik-project-authors",
+    "name": "The Solvik Project Authors",
+    "count": 14
+  },
+  {
+    "id": "the-thoorigai-project-authors",
+    "name": "The Thoorigai Project Authors",
+    "count": 1
+  },
+  {
+    "id": "the-vektra-project-authors",
+    "name": "The Vektra Project Authors",
+    "count": 1
+  },
+  {
     "id": "the-vietnamese-nom-preservation-foundation-nom-na-group",
     "name": "The Vietnamese Nom Preservation Foundation — Nom Na Group",
     "count": 3
+  },
+  {
+    "id": "thecsguy",
+    "name": "thecsguy",
+    "count": 1
   },
   {
     "id": "thomas-junold",
@@ -3258,6 +3453,11 @@
     "id": "tiro-typeworks-ltd",
     "name": "Tiro Typeworks Ltd.",
     "count": 28
+  },
+  {
+    "id": "tishte-project",
+    "name": "Tishte Project",
+    "count": 14
   },
   {
     "id": "tlab-inc",
@@ -3515,6 +3715,11 @@
     "count": 3
   },
   {
+    "id": "wanted-lab-inc",
+    "name": "Wanted Lab, Inc.",
+    "count": 2
+  },
+  {
     "id": "wcys-co",
     "name": "WCYS & Co.",
     "count": 1
@@ -3598,6 +3803,11 @@
     "id": "yellow-type-foundry",
     "name": "Yellow Type Foundry",
     "count": 40
+  },
+  {
+    "id": "yibin-yang",
+    "name": "Yibin Yang",
+    "count": 1
   },
   {
     "id": "yoondesign-group",
@@ -3812,7 +4022,7 @@
   {
     "id": "未知品牌",
     "name": "未知品牌",
-    "count": 667
+    "count": 706
   },
   {
     "id": "栗壳字库",
