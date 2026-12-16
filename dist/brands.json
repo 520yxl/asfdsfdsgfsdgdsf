@@ -62,7 +62,12 @@
   {
     "id": "adobe-systems-incorporated",
     "name": "Adobe Systems Incorporated",
-    "count": 31
+    "count": 32
+  },
+  {
+    "id": "adobe-systems-incorporated-ookami-inc",
+    "name": "Adobe Systems Incorporated, ookami Inc.",
+    "count": 6
   },
   {
     "id": "agung-rohmat",
@@ -282,7 +287,7 @@
   {
     "id": "anrt",
     "name": "ANRT",
-    "count": 10
+    "count": 20
   },
   {
     "id": "anton-koovit",
@@ -370,6 +375,11 @@
     "count": 75
   },
   {
+    "id": "atelier-national-de-recherche-typographique-anrt",
+    "name": "Atelier National de Recherche Typographique (ANRT)",
+    "count": 1
+  },
+  {
     "id": "atelier-triay",
     "name": "Atelier Triay",
     "count": 1
@@ -442,11 +452,21 @@
   {
     "id": "belleve-invis",
     "name": "Belleve Invis",
-    "count": 184
+    "count": 262
   },
   {
     "id": "bemby-bantara-narendra-and-made-suatjana",
     "name": "Bemby Bantara Narendra and Made Suatjana",
+    "count": 1
+  },
+  {
+    "id": "ben-busby",
+    "name": "Ben Busby",
+    "count": 1
+  },
+  {
+    "id": "bited",
+    "name": "bited",
     "count": 1
   },
   {
@@ -865,6 +885,11 @@
     "count": 2
   },
   {
+    "id": "defharo",
+    "name": "deFharo",
+    "count": 2
+  },
+  {
     "id": "dejavu-fonts-team",
     "name": "DejaVu fonts team",
     "count": 34
@@ -887,7 +912,7 @@
   {
     "id": "des-magmeta-fontworks-inc",
     "name": "Des-Magmeta, Fontworks Inc.",
-    "count": 6
+    "count": 7
   },
   {
     "id": "designed-by-takis-katsoulidis-and-george-d-matthiopoulos",
@@ -1077,7 +1102,7 @@
   {
     "id": "etcetera-type-co",
     "name": "Etcetera Type Co",
-    "count": 6
+    "count": 33
   },
   {
     "id": "etcetera-type-company",
@@ -1220,6 +1245,11 @@
     "count": 10
   },
   {
+    "id": "fontuni",
+    "name": "FontUni",
+    "count": 20
+  },
+  {
     "id": "fontworks-inc",
     "name": "Fontworks Inc.",
     "count": 27
@@ -1350,6 +1380,11 @@
     "count": 4
   },
   {
+    "id": "gtf",
+    "name": "GTF",
+    "count": 1
+  },
+  {
     "id": "gustavo-dipre-gbrenda1987-gmail-com",
     "name": "Gustavo Dipre (gbrenda1987@gmail.com)",
     "count": 2
@@ -1358,6 +1393,11 @@
     "id": "gutenberg-labo",
     "name": "Gutenberg Labo",
     "count": 1
+  },
+  {
+    "id": "gutenberg-labo-adobe",
+    "name": "Gutenberg Labo; Adobe",
+    "count": 2
   },
   {
     "id": "guyu-beijing-co-ltd",
@@ -1640,6 +1680,11 @@
     "count": 62
   },
   {
+    "id": "jhaemin",
+    "name": "jhaemin",
+    "count": 8
+  },
+  {
     "id": "jialun-company-bangfont",
     "name": "Jialun Company;Bangfont",
     "count": 1
@@ -1915,6 +1960,11 @@
     "count": 2
   },
   {
+    "id": "kyrylo-tkachov-marchela-mozhyna-serhii-makarenko-maria-weinstein-zakhar-kryvoshyya",
+    "name": "Kyrylo Tkachov, Marchela Mozhyna, Serhii Makarenko, Maria Weinstein, Zakhar Kryvoshyya",
+    "count": 18
+  },
+  {
     "id": "lafontype",
     "name": "Lafontype",
     "count": 20
@@ -2008,6 +2058,11 @@
     "id": "logosc",
     "name": "LogoSC",
     "count": 4
+  },
+  {
+    "id": "lokal-container",
+    "name": "Lokal Container",
+    "count": 1
   },
   {
     "id": "lorchin-sans",
@@ -2277,7 +2332,7 @@
   {
     "id": "mooniak",
     "name": "Mooniak",
-    "count": 15
+    "count": 16
   },
   {
     "id": "moonlit-owen",
@@ -2367,7 +2422,7 @@
   {
     "id": "nbr-bastien-sozeau",
     "name": "NBR — Bastien Sozeau",
-    "count": 5
+    "count": 6
   },
   {
     "id": "ndiscover",
@@ -2730,9 +2785,19 @@
     "count": 5
   },
   {
+    "id": "pronama-llc",
+    "name": "Pronama LLC",
+    "count": 1
+  },
+  {
     "id": "pushpananda-ekanayake",
     "name": "Pushpananda Ekanayake",
     "count": 3
+  },
+  {
+    "id": "puzzylpiece",
+    "name": "puzzylpiece",
+    "count": 1
   },
   {
     "id": "pyj-typolab-inc",
@@ -2750,9 +2815,19 @@
     "count": 1
   },
   {
+    "id": "quiple-x0y0pxfreefont",
+    "name": "quiple; x0y0pxFreeFont",
+    "count": 1
+  },
+  {
     "id": "quote-unquote-apps",
     "name": "Quote-Unquote Apps",
     "count": 8
+  },
+  {
+    "id": "qwerasd",
+    "name": "Qwerasd",
+    "count": 20
   },
   {
     "id": "radio-canada",
@@ -2807,7 +2882,7 @@
   {
     "id": "raptortype",
     "name": "RAPTORTYPE",
-    "count": 13
+    "count": 14
   },
   {
     "id": "rareearth",
@@ -2892,7 +2967,7 @@
   {
     "id": "rsms",
     "name": "rsms",
-    "count": 144
+    "count": 145
   },
   {
     "id": "ryan-oksenhorn",
@@ -2992,7 +3067,7 @@
   {
     "id": "sebastien-sanfilippo",
     "name": "Sebastien Sanfilippo",
-    "count": 1
+    "count": 2
   },
   {
     "id": "sekuya",
@@ -3022,6 +3097,11 @@
   {
     "id": "sergey-steblina-jovanny-lemonad",
     "name": "Sergey Steblina, Jovanny Lemonad",
+    "count": 1
+  },
+  {
+    "id": "sergio-garc-a-mondaray",
+    "name": "Sergio García Mondaray",
     "count": 1
   },
   {
@@ -3148,6 +3228,11 @@
     "id": "stairsfor",
     "name": "Stairsfor",
     "count": 8
+  },
+  {
+    "id": "stefan-peev",
+    "name": "Stefan Peev",
+    "count": 1
   },
   {
     "id": "stefan-schmidt-art",
@@ -3410,6 +3495,11 @@
     "count": 1
   },
   {
+    "id": "the-varcoda-mono-project-authors",
+    "name": "The Varcoda Mono Project Authors",
+    "count": 2
+  },
+  {
     "id": "the-vektra-project-authors",
     "name": "The Vektra Project Authors",
     "count": 1
@@ -3452,7 +3542,7 @@
   {
     "id": "tiro-typeworks-ltd",
     "name": "Tiro Typeworks Ltd.",
-    "count": 28
+    "count": 29
   },
   {
     "id": "tishte-project",
@@ -3637,12 +3727,17 @@
   {
     "id": "uncut-wtf",
     "name": "UNCUT.wtf",
-    "count": 1
+    "count": 3
   },
   {
     "id": "underforest-design",
     "name": "UNDERFOREST DESIGN",
     "count": 200
+  },
+  {
+    "id": "unicode",
+    "name": "Unicode",
+    "count": 1
   },
   {
     "id": "universal-thirst-ehf",
@@ -3727,7 +3822,12 @@
   {
     "id": "wei-huang",
     "name": "Wei Huang",
-    "count": 26
+    "count": 44
+  },
+  {
+    "id": "wonder-unit-inc",
+    "name": "Wonder Unit Inc.",
+    "count": 16
   },
   {
     "id": "woowa-brothers-corporation",
@@ -3755,9 +3855,19 @@
     "count": 3
   },
   {
+    "id": "x0y0pxfreefont",
+    "name": "x0y0pxFreeFont",
+    "count": 1
+  },
+  {
     "id": "xiangcui",
     "name": "",
     "count": 14
+  },
+  {
+    "id": "xiangdong-zeng",
+    "name": "Xiangdong Zeng",
+    "count": 1
   },
   {
     "id": "xiaoyuan-gao",
@@ -4022,7 +4132,7 @@
   {
     "id": "未知品牌",
     "name": "未知品牌",
-    "count": 706
+    "count": 803
   },
   {
     "id": "栗壳字库",
