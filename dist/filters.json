@@ -9,7 +9,7 @@
     {
       "code": "zh-Hans",
       "name": "简体中文",
-      "count": 2524
+      "count": 2525
     },
     {
       "code": "zh-Hant",
@@ -19,7 +19,7 @@
     {
       "code": "en",
       "name": "英语",
-      "count": 15698
+      "count": 15701
     },
     {
       "code": "ko",
@@ -36,22 +36,22 @@
     {
       "code": "Latin",
       "name": "拉丁字母",
-      "count": 15649
+      "count": 15652
     },
     {
       "code": "Hiragana-Katakana",
       "name": "日文假名",
-      "count": 4781
+      "count": 4783
     },
     {
       "code": "Han",
       "name": "汉字",
-      "count": 5355
+      "count": 5357
     },
     {
       "code": "Cyrillic",
       "name": "西里尔字母",
-      "count": 8120
+      "count": 8122
     },
     {
       "code": "Arabic",
@@ -61,7 +61,7 @@
     {
       "code": "Hangul",
       "name": "韩文",
-      "count": 1960
+      "count": 1961
     }
   ],
   "categories": [
@@ -71,7 +71,7 @@
     },
     {
       "name": "其他",
-      "count": 9739
+      "count": 9741
     },
     {
       "name": "圆体",
@@ -87,7 +87,7 @@
     },
     {
       "name": "楷体",
-      "count": 237
+      "count": 238
     },
     {
       "name": "艺术体",
@@ -1071,6 +1071,11 @@
       "id": "chill",
       "name": "",
       "count": 207
+    },
+    {
+      "id": "chilltype",
+      "name": "ChillType",
+      "count": 1
     },
     {
       "id": "chris-simpson",
@@ -2480,7 +2485,7 @@
     {
       "id": "lokal-container",
       "name": "Lokal Container",
-      "count": 1
+      "count": 2
     },
     {
       "id": "lorchin-sans",
@@ -3926,6 +3931,11 @@
       "id": "the-vietnamese-nom-preservation-foundation-nom-na-group",
       "name": "The Vietnamese Nom Preservation Foundation — Nom Na Group",
       "count": 3
+    },
+    {
+      "id": "the-x12y12pxmaruminya-project-authors-quiple",
+      "name": "The x12y12pxMaruMinya Project Authors; quiple",
+      "count": 1
     },
     {
       "id": "thecsguy",

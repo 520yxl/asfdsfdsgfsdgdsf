@@ -655,6 +655,11 @@
     "count": 207
   },
   {
+    "id": "chilltype",
+    "name": "ChillType",
+    "count": 1
+  },
+  {
     "id": "chris-simpson",
     "name": "Chris Simpson",
     "count": 2
@@ -2062,7 +2067,7 @@
   {
     "id": "lokal-container",
     "name": "Lokal Container",
-    "count": 1
+    "count": 2
   },
   {
     "id": "lorchin-sans",
@@ -3508,6 +3513,11 @@
     "id": "the-vietnamese-nom-preservation-foundation-nom-na-group",
     "name": "The Vietnamese Nom Preservation Foundation — Nom Na Group",
     "count": 3
+  },
+  {
+    "id": "the-x12y12pxmaruminya-project-authors-quiple",
+    "name": "The x12y12pxMaruMinya Project Authors; quiple",
+    "count": 1
   },
   {
     "id": "thecsguy",
