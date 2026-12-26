@@ -802,7 +802,7 @@
   {
     "id": "colophon-foundry",
     "name": "Colophon Foundry",
-    "count": 110
+    "count": 132
   },
   {
     "id": "colophon-foundry-benjamin-critton",
@@ -2415,6 +2415,11 @@
     "count": 1
   },
   {
+    "id": "manpo",
+    "name": "manpo",
+    "count": 1
+  },
+  {
     "id": "mant0u-artakana",
     "name": "Mant0u / artakana",
     "count": 1
@@ -3840,14 +3845,29 @@
     "count": 4
   },
   {
+    "id": "the-limn-sans-project-authors",
+    "name": "The Limn Sans Project Authors",
+    "count": 9
+  },
+  {
     "id": "the-miranda-sans-project",
     "name": "The Miranda Sans Project",
     "count": 2
   },
   {
+    "id": "the-nin-project-authors",
+    "name": "The Nin Project Authors",
+    "count": 20
+  },
+  {
     "id": "the-northern-block-ltd",
     "name": "The Northern Block Ltd.",
     "count": 5
+  },
+  {
+    "id": "the-orlo-project-authors",
+    "name": "The Orlo Project Authors",
+    "count": 4
   },
   {
     "id": "the-qyrandar-project-authors-based-on-montserrat-by-julieta-ulanovsky",
@@ -3873,6 +3893,16 @@
     "id": "the-solvik-project-authors",
     "name": "The Solvik Project Authors",
     "count": 14
+  },
+  {
+    "id": "the-springald-project-authors",
+    "name": "The Springald Project Authors",
+    "count": 4
+  },
+  {
+    "id": "the-stelzer-project-authors",
+    "name": "The Stelzer Project Authors",
+    "count": 4
   },
   {
     "id": "the-tap-viet-fonts-project-authors",
@@ -4567,7 +4597,7 @@
   {
     "id": "未知品牌",
     "name": "未知品牌",
-    "count": 1015
+    "count": 1044
   },
   {
     "id": "栗壳字库",
