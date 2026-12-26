@@ -9,7 +9,7 @@
     {
       "code": "zh-Hans",
       "name": "简体中文",
-      "count": 2528
+      "count": 2529
     },
     {
       "code": "zh-Hant",
@@ -19,12 +19,12 @@
     {
       "code": "en",
       "name": "英语",
-      "count": 16669
+      "count": 16863
     },
     {
       "code": "ko",
       "name": "韩语",
-      "count": 454
+      "count": 470
     }
   ],
   "scripts": [
@@ -36,32 +36,32 @@
     {
       "code": "Latin",
       "name": "拉丁字母",
-      "count": 16619
+      "count": 16812
     },
     {
       "code": "Hiragana-Katakana",
       "name": "日文假名",
-      "count": 4802
+      "count": 4830
     },
     {
       "code": "Han",
       "name": "汉字",
-      "count": 5370
+      "count": 5373
     },
     {
       "code": "Cyrillic",
       "name": "西里尔字母",
-      "count": 8430
+      "count": 8512
     },
     {
       "code": "Arabic",
       "name": "阿拉伯字母",
-      "count": 620
+      "count": 629
     },
     {
       "code": "Hangul",
       "name": "韩文",
-      "count": 1960
+      "count": 1986
     }
   ],
   "categories": [
@@ -71,15 +71,15 @@
     },
     {
       "name": "其他",
-      "count": 10353
+      "count": 10525
     },
     {
       "name": "圆体",
-      "count": 262
+      "count": 264
     },
     {
       "name": "宋体",
-      "count": 1312
+      "count": 1314
     },
     {
       "name": "手写体",
@@ -91,11 +91,11 @@
     },
     {
       "name": "艺术体",
-      "count": 168
+      "count": 170
     },
     {
       "name": "黑体",
-      "count": 4263
+      "count": 4279
     }
   ],
   "weights": [
@@ -472,6 +472,11 @@
       "count": 2
     },
     {
+      "id": "accentype-foundry",
+      "name": "Accentype Foundry",
+      "count": 1
+    },
+    {
       "id": "adam-enzo",
       "name": "Adam Enzo",
       "count": 22
@@ -515,6 +520,11 @@
       "id": "agustina-mingote",
       "name": "Agustina Mingote",
       "count": 3
+    },
+    {
+      "id": "ahmad-fawaid",
+      "name": "Ahmad Fawaid",
+      "count": 1
     },
     {
       "id": "ahmed-abdelhamed",
@@ -677,6 +687,11 @@
       "count": 4
     },
     {
+      "id": "andreas-rudolph",
+      "name": "Andreas Rudolph",
+      "count": 1
+    },
+    {
       "id": "andres-torresi",
       "name": "Andres Torresi",
       "count": 1
@@ -779,7 +794,17 @@
     {
       "id": "applied-design-works-letters-from-sweden",
       "name": "Applied Design Works, Letters from Sweden",
-      "count": 4
+      "count": 6
+    },
+    {
+      "id": "arabybot",
+      "name": "ArabyBot",
+      "count": 1
+    },
+    {
+      "id": "arabyhost",
+      "name": "ArabyHost",
+      "count": 1
     },
     {
       "id": "aratakana",
@@ -907,9 +932,14 @@
       "count": 8
     },
     {
+      "id": "basement-studio",
+      "name": "Basement Studio",
+      "count": 1
+    },
+    {
       "id": "basement-studio-vercel-andr-s-briganti-guido-ferreyra-mateo-zaragoza",
       "name": "Basement.studio, Vercel, Andrés Briganti, Guido Ferreyra, Mateo Zaragoza",
-      "count": 120
+      "count": 121
     },
     {
       "id": "basileous",
@@ -979,12 +1009,12 @@
     {
       "id": "bold-monday",
       "name": "Bold Monday",
-      "count": 83
+      "count": 87
     },
     {
       "id": "bolt-cutter-type",
       "name": "Bolt Cutter Type",
-      "count": 2
+      "count": 3
     },
     {
       "id": "bonjour-monde",
@@ -1045,6 +1075,11 @@
       "id": "brownfox",
       "name": "Brownfox",
       "count": 3
+    },
+    {
+      "id": "buena",
+      "name": "Buena",
+      "count": 1
     },
     {
       "id": "but-ko",
@@ -1129,7 +1164,7 @@
     {
       "id": "carrois-corporate-gbr-edenspiekermann-ag",
       "name": "Carrois Corporate GbR & Edenspiekermann AG",
-      "count": 180
+      "count": 182
     },
     {
       "id": "carrois-type-design",
@@ -1227,9 +1262,14 @@
       "count": 3
     },
     {
+      "id": "collective-typeworks",
+      "name": "Collective Typeworks",
+      "count": 1
+    },
+    {
       "id": "collletttivo",
       "name": "Collletttivo",
-      "count": 22
+      "count": 29
     },
     {
       "id": "colophon-foundry",
@@ -1462,6 +1502,11 @@
       "count": 3
     },
     {
+      "id": "demir-s-rmeli",
+      "name": "Demir Sürmeli",
+      "count": 1
+    },
+    {
       "id": "denis-masharov",
       "name": "Denis Masharov",
       "count": 10
@@ -1612,6 +1657,11 @@
       "count": 39
     },
     {
+      "id": "eight-mile-services-ltd",
+      "name": "Eight Mile Services Ltd",
+      "count": 1
+    },
+    {
       "id": "eigil-nikolajsen",
       "name": "Eigil Nikolajsen",
       "count": 9
@@ -1664,7 +1714,7 @@
     {
       "id": "ertekin-erdin",
       "name": "Ertekin Erdin",
-      "count": 3
+      "count": 4
     },
     {
       "id": "etcetera-type-co",
@@ -1690,6 +1740,11 @@
       "id": "excellent",
       "name": "Excellent",
       "count": 32
+    },
+    {
+      "id": "explodi",
+      "name": "explodi",
+      "count": 1
     },
     {
       "id": "ezer-type-house",
@@ -1944,7 +1999,7 @@
     {
       "id": "gliftype-foundry",
       "name": "Gliftype Foundry",
-      "count": 23
+      "count": 24
     },
     {
       "id": "glyphline",
@@ -2082,6 +2137,11 @@
       "count": 1
     },
     {
+      "id": "hikalabi",
+      "name": "Hikalabi",
+      "count": 1
+    },
+    {
       "id": "honglei",
       "name": "SlideFont",
       "count": 10
@@ -2094,7 +2154,7 @@
     {
       "id": "howlingfounts",
       "name": "howlingFounts",
-      "count": 26
+      "count": 27
     },
     {
       "id": "hss-nanofont",
@@ -2175,6 +2235,11 @@
       "id": "ibrahim-uzun",
       "name": "Ibrahim Uzun",
       "count": 10
+    },
+    {
+      "id": "iframe-type-foundry",
+      "name": "iFRAME TYPE FOUNDRY",
+      "count": 1
     },
     {
       "id": "igino-marini",
@@ -2312,9 +2377,14 @@
       "count": 7
     },
     {
+      "id": "jerome-knebusch",
+      "name": "Jerome Knebusch",
+      "count": 1
+    },
+    {
       "id": "jetbrains",
       "name": "JetBrains",
-      "count": 62
+      "count": 74
     },
     {
       "id": "jetsmax-studio",
@@ -2425,6 +2495,11 @@
       "id": "jovanny-lemonad",
       "name": "Jovanny Lemonad",
       "count": 20
+    },
+    {
+      "id": "jpeg",
+      "name": "Jpeg",
+      "count": 1
     },
     {
       "id": "jt-foundry",
@@ -2552,6 +2627,11 @@
       "count": 12
     },
     {
+      "id": "ketaba-fonts",
+      "name": "Ketaba Fonts",
+      "count": 1
+    },
+    {
       "id": "keussel-studio",
       "name": "Keussel Studio",
       "count": 2
@@ -2600,6 +2680,11 @@
       "id": "kinuta-font-factory",
       "name": "Kinuta Font Factory",
       "count": 8
+    },
+    {
+      "id": "kiwari-kolektiv",
+      "name": "Kiwari Kolektiv",
+      "count": 1
     },
     {
       "id": "koci",
@@ -2754,7 +2839,7 @@
     {
       "id": "lokal-container",
       "name": "Lokal Container",
-      "count": 2
+      "count": 4
     },
     {
       "id": "lorchin-sans",
@@ -2795,6 +2880,11 @@
       "id": "lukelee-design",
       "name": "LukeLee Design",
       "count": 12
+    },
+    {
+      "id": "lumeo-sans-project",
+      "name": "LUMEO Sans Project",
+      "count": 2
     },
     {
       "id": "lxfly2000",
@@ -3007,9 +3097,19 @@
       "count": 1
     },
     {
+      "id": "mixfont-llc-type-innovations-inc",
+      "name": "Mixfont LLC, Type Innovations Inc.",
+      "count": 1
+    },
+    {
       "id": "mobile-telecommunications-company-zain-2024",
       "name": "Mobile Telecommunications Company (Zain), 2024",
       "count": 8
+    },
+    {
+      "id": "molarmanful",
+      "name": "molarmanful",
+      "count": 2
     },
     {
       "id": "monokrom-skriftforlag-as",
@@ -3044,7 +3144,7 @@
     {
       "id": "monotype-imaging-inc-simon-cozens",
       "name": "Monotype Imaging Inc., Simon Cozens",
-      "count": 1
+      "count": 2
     },
     {
       "id": "mooniak",
@@ -3149,7 +3249,7 @@
     {
       "id": "nbr-bastien-sozeau",
       "name": "NBR — Bastien Sozeau",
-      "count": 6
+      "count": 9
     },
     {
       "id": "ndiscover",
@@ -3517,6 +3617,11 @@
       "count": 2
     },
     {
+      "id": "polah-saipulkhurasan-gmail-com-prepared-for-google-fonts-by-david-welch-https-github-com-d",
+      "name": "Polah (saipulkhurasan@gmail.com), prepared for Google Fonts by David Welch (https://github.com/DCWelch)",
+      "count": 1
+    },
+    {
       "id": "pooja-saxena",
       "name": "Pooja Saxena",
       "count": 4
@@ -3544,7 +3649,7 @@
     {
       "id": "pronama-llc",
       "name": "Pronama LLC",
-      "count": 1
+      "count": 2
     },
     {
       "id": "pt-bintang-dyasta-indonesia",
@@ -3644,6 +3749,11 @@
     {
       "id": "raoul-audouin",
       "name": "Raoul Audouin",
+      "count": 2
+    },
+    {
+      "id": "raph-levien-cyreal",
+      "name": "Raph Levien, Cyreal",
       "count": 2
     },
     {
@@ -3752,6 +3862,11 @@
       "count": 145
     },
     {
+      "id": "ruben-luthman",
+      "name": "Ruben Luthman",
+      "count": 2
+    },
+    {
       "id": "ryan-oksenhorn",
       "name": "Ryan Oksenhorn",
       "count": 1
@@ -3800,6 +3915,16 @@
       "id": "saja-typeworks",
       "name": "Saja Typeworks",
       "count": 177
+    },
+    {
+      "id": "sajad-kazemi",
+      "name": "Sajad Kazemi",
+      "count": 4
+    },
+    {
+      "id": "salah-eddine-lachkar",
+      "name": "Salah Eddine Lachkar",
+      "count": 1
     },
     {
       "id": "sandoll-communications-inc",
@@ -4034,7 +4159,7 @@
     {
       "id": "stefan-peev",
       "name": "Stefan Peev",
-      "count": 1
+      "count": 2
     },
     {
       "id": "stefan-schmidt-art",
@@ -4042,9 +4167,24 @@
       "count": 16
     },
     {
+      "id": "steinberg-daniel-benjamin-miller",
+      "name": "Steinberg, Daniel Benjamin Miller",
+      "count": 4
+    },
+    {
       "id": "steinberg-media-technologies-gmbh",
       "name": "Steinberg Media Technologies GmbH",
       "count": 2
+    },
+    {
+      "id": "stephan-wagner",
+      "name": "Stephan Wagner",
+      "count": 1
+    },
+    {
+      "id": "steve-gigou",
+      "name": "Steve Gigou",
+      "count": 1
     },
     {
       "id": "steve-yuu-fontworks-inc",
@@ -4447,6 +4587,11 @@
       "count": 16
     },
     {
+      "id": "tom-creighton",
+      "name": "Tom Creighton",
+      "count": 1
+    },
+    {
       "id": "tom-le-masson-banning-lover",
       "name": "Tom Le Masson Banning Lover",
       "count": 3
@@ -4692,6 +4837,11 @@
       "count": 10
     },
     {
+      "id": "violet-office",
+      "name": "Violet Office",
+      "count": 1
+    },
+    {
       "id": "vivarado-andreas-kalpakidis",
       "name": "VivaRado, Andreas Kalpakidis",
       "count": 2
@@ -4730,6 +4880,11 @@
       "id": "wei-huang",
       "name": "Wei Huang",
       "count": 44
+    },
+    {
+      "id": "wonder-unit",
+      "name": "Wonder Unit",
+      "count": 9
     },
     {
       "id": "wonder-unit-inc",
@@ -5049,7 +5204,7 @@
     {
       "id": "未知品牌",
       "name": "未知品牌",
-      "count": 1057
+      "count": 1162
     },
     {
       "id": "栗壳字库",

@@ -7,31 +7,31 @@
   {
     "code": "Latin",
     "name": "拉丁字母",
-    "count": 16619
+    "count": 16812
   },
   {
     "code": "Hiragana-Katakana",
     "name": "日文假名",
-    "count": 4802
+    "count": 4830
   },
   {
     "code": "Han",
     "name": "汉字",
-    "count": 5370
+    "count": 5373
   },
   {
     "code": "Cyrillic",
     "name": "西里尔字母",
-    "count": 8430
+    "count": 8512
   },
   {
     "code": "Arabic",
     "name": "阿拉伯字母",
-    "count": 620
+    "count": 629
   },
   {
     "code": "Hangul",
     "name": "韩文",
-    "count": 1960
+    "count": 1986
   }
 ]
