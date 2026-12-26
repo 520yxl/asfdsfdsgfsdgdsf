@@ -510,6 +510,11 @@
     "count": 18
   },
   {
+    "id": "beamseree",
+    "name": "Beamseree",
+    "count": 10
+  },
+  {
     "id": "belleve-invis",
     "name": "Belleve Invis",
     "count": 262
@@ -668,6 +673,11 @@
     "id": "capitalics-wtf",
     "name": "Capitalics.wtf",
     "count": 2
+  },
+  {
+    "id": "carl-j-kurtz-after-mirat-masson-after-sora-sagano",
+    "name": "Carl J. Kurtz after Mirat-Masson after Sora Sagano",
+    "count": 5
   },
   {
     "id": "carolina-giovagnoli-andres-torresi",
@@ -1495,6 +1505,11 @@
     "count": 8
   },
   {
+    "id": "gideon-awolesi",
+    "name": "Gideon Awolesi",
+    "count": 6
+  },
+  {
     "id": "github",
     "name": "GitHub",
     "count": 2
@@ -2203,6 +2218,11 @@
     "id": "kyrylo-tkachov-marchela-mozhyna-serhii-makarenko-maria-weinstein-zakhar-kryvoshyya",
     "name": "Kyrylo Tkachov, Marchela Mozhyna, Serhii Makarenko, Maria Weinstein, Zakhar Kryvoshyya",
     "count": 18
+  },
+  {
+    "id": "l-atelier-gege-llc",
+    "name": "L'Atelier Gege LLC",
+    "count": 22
   },
   {
     "id": "lafontype",
@@ -3105,6 +3125,11 @@
     "count": 1
   },
   {
+    "id": "pt-bintang-dyasta-indonesia",
+    "name": "PT Bintang Dyasta Indonesia",
+    "count": 2
+  },
+  {
     "id": "pushpananda-ekanayake",
     "name": "Pushpananda Ekanayake",
     "count": 3
@@ -3890,6 +3915,11 @@
     "count": 2
   },
   {
+    "id": "the-ruthenium-sans-project-authors",
+    "name": "The Ruthenium Sans Project Authors",
+    "count": 6
+  },
+  {
     "id": "the-solvik-project-authors",
     "name": "The Solvik Project Authors",
     "count": 14
@@ -4597,7 +4627,7 @@
   {
     "id": "未知品牌",
     "name": "未知品牌",
-    "count": 1044
+    "count": 1057
   },
   {
     "id": "栗壳字库",

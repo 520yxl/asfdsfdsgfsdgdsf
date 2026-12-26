@@ -19,7 +19,7 @@
     {
       "code": "en",
       "name": "英语",
-      "count": 16605
+      "count": 16669
     },
     {
       "code": "ko",
@@ -36,7 +36,7 @@
     {
       "code": "Latin",
       "name": "拉丁字母",
-      "count": 16555
+      "count": 16619
     },
     {
       "code": "Hiragana-Katakana",
@@ -51,7 +51,7 @@
     {
       "code": "Cyrillic",
       "name": "西里尔字母",
-      "count": 8392
+      "count": 8430
     },
     {
       "code": "Arabic",
@@ -71,7 +71,7 @@
     },
     {
       "name": "其他",
-      "count": 10319
+      "count": 10353
     },
     {
       "name": "圆体",
@@ -95,7 +95,7 @@
     },
     {
       "name": "黑体",
-      "count": 4233
+      "count": 4263
     }
   ],
   "weights": [
@@ -932,6 +932,11 @@
       "count": 18
     },
     {
+      "id": "beamseree",
+      "name": "Beamseree",
+      "count": 10
+    },
+    {
       "id": "belleve-invis",
       "name": "Belleve Invis",
       "count": 262
@@ -1090,6 +1095,11 @@
       "id": "capitalics-wtf",
       "name": "Capitalics.wtf",
       "count": 2
+    },
+    {
+      "id": "carl-j-kurtz-after-mirat-masson-after-sora-sagano",
+      "name": "Carl J. Kurtz after Mirat-Masson after Sora Sagano",
+      "count": 5
     },
     {
       "id": "carolina-giovagnoli-andres-torresi",
@@ -1917,6 +1927,11 @@
       "count": 8
     },
     {
+      "id": "gideon-awolesi",
+      "name": "Gideon Awolesi",
+      "count": 6
+    },
+    {
       "id": "github",
       "name": "GitHub",
       "count": 2
@@ -2625,6 +2640,11 @@
       "id": "kyrylo-tkachov-marchela-mozhyna-serhii-makarenko-maria-weinstein-zakhar-kryvoshyya",
       "name": "Kyrylo Tkachov, Marchela Mozhyna, Serhii Makarenko, Maria Weinstein, Zakhar Kryvoshyya",
       "count": 18
+    },
+    {
+      "id": "l-atelier-gege-llc",
+      "name": "L'Atelier Gege LLC",
+      "count": 22
     },
     {
       "id": "lafontype",
@@ -3527,6 +3547,11 @@
       "count": 1
     },
     {
+      "id": "pt-bintang-dyasta-indonesia",
+      "name": "PT Bintang Dyasta Indonesia",
+      "count": 2
+    },
+    {
       "id": "pushpananda-ekanayake",
       "name": "Pushpananda Ekanayake",
       "count": 3
@@ -4312,6 +4337,11 @@
       "count": 2
     },
     {
+      "id": "the-ruthenium-sans-project-authors",
+      "name": "The Ruthenium Sans Project Authors",
+      "count": 6
+    },
+    {
       "id": "the-solvik-project-authors",
       "name": "The Solvik Project Authors",
       "count": 14
@@ -5019,7 +5049,7 @@
     {
       "id": "未知品牌",
       "name": "未知品牌",
-      "count": 1044
+      "count": 1057
     },
     {
       "id": "栗壳字库",
