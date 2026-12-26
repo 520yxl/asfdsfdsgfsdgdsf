@@ -1,10 +1,10 @@
 {
   "source": "fontsource",
-  "upstream_commit": "de696f5f477102ec7f7e6ebfd1e6405a24b672f0",
-  "desktop_files": 1680,
-  "unique_blobs": 1680,
-  "added": 1579,
-  "index_count": 15702,
+  "upstream_commit": "a41b188cb2b5e5464676ba4d9fc0d6eef5b01403",
+  "desktop_files": 2492,
+  "unique_blobs": 2492,
+  "added": 2389,
+  "index_count": 16512,
   "formats": [
     "ttf",
     "otf"
