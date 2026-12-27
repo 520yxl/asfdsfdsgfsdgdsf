@@ -4,82 +4,82 @@
     {
       "code": "ja",
       "name": "日语",
-      "count": 1779
+      "count": 1797
     },
     {
       "code": "zh-Hans",
       "name": "简体中文",
-      "count": 2529
+      "count": 2538
     },
     {
       "code": "zh-Hant",
       "name": "繁体中文",
-      "count": 1683
+      "count": 1689
     },
     {
       "code": "en",
       "name": "英语",
-      "count": 16863
+      "count": 17122
     },
     {
       "code": "ko",
       "name": "韩语",
-      "count": 470
+      "count": 502
     }
   ],
   "scripts": [
     {
       "code": "Hebrew",
       "name": "希伯来字母",
-      "count": 1024
+      "count": 1051
     },
     {
       "code": "Latin",
       "name": "拉丁字母",
-      "count": 16812
+      "count": 17071
     },
     {
       "code": "Hiragana-Katakana",
       "name": "日文假名",
-      "count": 4830
+      "count": 4927
     },
     {
       "code": "Han",
       "name": "汉字",
-      "count": 5373
+      "count": 5508
     },
     {
       "code": "Cyrillic",
       "name": "西里尔字母",
-      "count": 8512
+      "count": 8698
     },
     {
       "code": "Arabic",
       "name": "阿拉伯字母",
-      "count": 629
+      "count": 656
     },
     {
       "code": "Hangul",
       "name": "韩文",
-      "count": 1986
+      "count": 2036
     }
   ],
   "categories": [
     {
       "name": "书法体",
-      "count": 3
+      "count": 4
     },
     {
       "name": "其他",
-      "count": 10525
+      "count": 10739
     },
     {
       "name": "圆体",
-      "count": 264
+      "count": 270
     },
     {
       "name": "宋体",
-      "count": 1314
+      "count": 1315
     },
     {
       "name": "手写体",
@@ -87,15 +87,15 @@
     },
     {
       "name": "楷体",
-      "count": 239
+      "count": 245
     },
     {
       "name": "艺术体",
-      "count": 170
+      "count": 171
     },
     {
       "name": "黑体",
-      "count": 4279
+      "count": 4309
     }
   ],
   "weights": [
@@ -472,6 +472,11 @@
       "count": 2
     },
     {
+      "id": "abdullah-arif",
+      "name": "Abdullah Arif",
+      "count": 3
+    },
+    {
       "id": "accentype-foundry",
       "name": "Accentype Foundry",
       "count": 1
@@ -587,6 +592,11 @@
       "count": 20
     },
     {
+      "id": "alexander-dyriavin",
+      "name": "Alexander Dyriavin",
+      "count": 32
+    },
+    {
       "id": "alexander-kalachev-alexey-maslov-jovanny-lemonad",
       "name": "Alexander Kalachev, Alexey Maslov, Jovanny Lemonad",
       "count": 2
@@ -629,7 +639,7 @@
     {
       "id": "alif-type",
       "name": "Alif Type",
-      "count": 6
+      "count": 10
     },
     {
       "id": "alina-sava",
@@ -795,6 +805,11 @@
       "id": "applied-design-works-letters-from-sweden",
       "name": "Applied Design Works, Letters from Sweden",
       "count": 6
+    },
+    {
+      "id": "arabic-calligraphy",
+      "name": "Arabic Calligraphy",
+      "count": 1
     },
     {
       "id": "arabybot",
@@ -969,7 +984,7 @@
     {
       "id": "belleve-invis",
       "name": "Belleve Invis",
-      "count": 262
+      "count": 280
     },
     {
       "id": "bemby-bantara-narendra-and-made-suatjana",
@@ -1287,6 +1302,11 @@
       "count": 20
     },
     {
+      "id": "connor-love",
+      "name": "Connor Love",
+      "count": 4
+    },
+    {
       "id": "constanza-artigas-preller",
       "name": "Constanza Artigas Preller",
       "count": 2
@@ -1470,6 +1490,11 @@
       "id": "david-jonathan-ross",
       "name": "David Jonathan Ross",
       "count": 8
+    },
+    {
+      "id": "david-mono-contributors",
+      "name": "David Mono contributors",
+      "count": 16
     },
     {
       "id": "david-williams",
@@ -1817,6 +1842,11 @@
       "count": 13
     },
     {
+      "id": "folded-press",
+      "name": "Folded Press",
+      "count": 18
+    },
+    {
       "id": "font-detective-llc",
       "name": "Font Detective LLC",
       "count": 1
@@ -1935,6 +1965,11 @@
       "id": "friedrich-althausen",
       "name": "Friedrich Althausen",
       "count": 20
+    },
+    {
+      "id": "frytyranno",
+      "name": "FryTyranno",
+      "count": 1
     },
     {
       "id": "fungi-type",
@@ -2120,6 +2155,11 @@
       "id": "hanzi-type-archaeo",
       "name": "Hanzi Type Archaeo",
       "count": 3
+    },
+    {
+      "id": "haunted-forge",
+      "name": "Haunted Forge",
+      "count": 16
     },
     {
       "id": "hector-gatti",
@@ -2899,7 +2939,7 @@
     {
       "id": "lxgw-fontworks-inc",
       "name": "LXGW / Fontworks Inc.",
-      "count": 6
+      "count": 12
     },
     {
       "id": "made-by-h-s-s",
@@ -2964,6 +3004,11 @@
     {
       "id": "maoken-nfsl2001",
       "name": "Maoken&NFSL2001",
+      "count": 1
+    },
+    {
+      "id": "maor-shalem",
+      "name": "Maor Shalem",
       "count": 1
     },
     {
@@ -3107,9 +3152,19 @@
       "count": 8
     },
     {
+      "id": "mohamed-elshiekh",
+      "name": "Mohamed Elshiekh",
+      "count": 6
+    },
+    {
       "id": "molarmanful",
       "name": "molarmanful",
       "count": 2
+    },
+    {
+      "id": "monad-abxy",
+      "name": "Monad ABXY",
+      "count": 8
     },
     {
       "id": "monokrom-skriftforlag-as",
@@ -3282,6 +3337,11 @@
       "count": 1
     },
     {
+      "id": "newsreader-math",
+      "name": "Newsreader Math",
+      "count": 3
+    },
+    {
       "id": "nguyen-type-foundry",
       "name": "Nguyen Type Foundry",
       "count": 2
@@ -3345,6 +3405,11 @@
       "id": "noponies-dale-sattler",
       "name": "Noponies | Dale Sattler",
       "count": 1
+    },
+    {
+      "id": "nose",
+      "name": "Nose",
+      "count": 12
     },
     {
       "id": "nowar-typeface",
@@ -3919,7 +3984,7 @@
     {
       "id": "sajad-kazemi",
       "name": "Sajad Kazemi",
-      "count": 4
+      "count": 8
     },
     {
       "id": "salah-eddine-lachkar",
@@ -4164,7 +4229,7 @@
     {
       "id": "stefan-schmidt-art",
       "name": "Stefan Schmidt Art",
-      "count": 16
+      "count": 20
     },
     {
       "id": "steinberg-daniel-benjamin-miller",
@@ -4299,7 +4364,7 @@
     {
       "id": "takwolf",
       "name": "TakWolf",
-      "count": 78
+      "count": 101
     },
     {
       "id": "tall-chai",
@@ -4455,6 +4520,11 @@
       "id": "the-orlo-project-authors",
       "name": "The Orlo Project Authors",
       "count": 4
+    },
+    {
+      "id": "the-pancake-mono-project-authors",
+      "name": "The Pancake Mono Project Authors",
+      "count": 32
     },
     {
       "id": "the-qyrandar-project-authors-based-on-montserrat-by-julieta-ulanovsky",
@@ -4774,7 +4844,7 @@
     {
       "id": "underforest-design",
       "name": "UNDERFOREST DESIGN",
-      "count": 200
+      "count": 202
     },
     {
       "id": "unicode",
@@ -4820,6 +4890,11 @@
       "id": "vernon-adams",
       "name": "Vernon Adams",
       "count": 131
+    },
+    {
+      "id": "vibes-mono-project",
+      "name": "Vibes Mono Project",
+      "count": 7
     },
     {
       "id": "vicente-lamonaca",
@@ -5204,7 +5279,7 @@
     {
       "id": "未知品牌",
       "name": "未知品牌",
-      "count": 1162
+      "count": 1200
     },
     {
       "id": "栗壳字库",

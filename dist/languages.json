@@ -2,26 +2,26 @@
   {
     "code": "ja",
     "name": "日语",
-    "count": 1779
+    "count": 1797
   },
   {
     "code": "zh-Hans",
     "name": "简体中文",
-    "count": 2529
+    "count": 2538
   },
   {
     "code": "zh-Hant",
     "name": "繁体中文",
-    "count": 1683
+    "count": 1689
   },
   {
     "code": "en",
     "name": "英语",
-    "count": 16863
+    "count": 17122
   },
   {
     "code": "ko",
     "name": "韩语",
-    "count": 470
+    "count": 502
   }
 ]
