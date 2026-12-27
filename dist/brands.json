@@ -257,7 +257,7 @@
   {
     "id": "anagata-design",
     "name": "Anagata Design",
-    "count": 1
+    "count": 5
   },
   {
     "id": "andhrapradesh-society-for-knowledge-networks",
@@ -562,7 +562,7 @@
   {
     "id": "belleve-invis",
     "name": "Belleve Invis",
-    "count": 280
+    "count": 604
   },
   {
     "id": "bemby-bantara-narendra-and-made-suatjana",
@@ -1602,7 +1602,7 @@
   {
     "id": "github",
     "name": "GitHub",
-    "count": 2
+    "count": 26
   },
   {
     "id": "github-inc-subsidiary-of-microsoft-corporation",
@@ -1772,7 +1772,7 @@
   {
     "id": "howlingfounts",
     "name": "howlingFounts",
-    "count": 27
+    "count": 28
   },
   {
     "id": "hss-nanofont",
@@ -1903,6 +1903,11 @@
     "id": "involta",
     "name": "Involta",
     "count": 6
+  },
+  {
+    "id": "irgen-salianji",
+    "name": "Irgen Salianji",
+    "count": 4
   },
   {
     "id": "irina-smirnova",
@@ -2695,6 +2700,11 @@
     "count": 3
   },
   {
+    "id": "miinona-design-studio",
+    "name": "Miinona Design Studio",
+    "count": 3
+  },
+  {
     "id": "mikhael-khrustik",
     "name": "Mikhael Khrustik",
     "count": 2
@@ -2742,7 +2752,7 @@
   {
     "id": "monad-abxy",
     "name": "Monad ABXY",
-    "count": 8
+    "count": 96
   },
   {
     "id": "monokrom-skriftforlag-as",
@@ -3415,6 +3425,11 @@
     "count": 4
   },
   {
+    "id": "re-eto",
+    "name": "Rešeto",
+    "count": 1
+  },
+  {
     "id": "red-hat",
     "name": "Red Hat",
     "count": 6
@@ -3470,6 +3485,11 @@
     "count": 2
   },
   {
+    "id": "robert-martin-campbell",
+    "name": "Robert Martin Campbell",
+    "count": 7
+  },
+  {
     "id": "rodrigo-fuenzalida",
     "name": "Rodrigo Fuenzalida",
     "count": 2
@@ -3502,7 +3522,12 @@
   {
     "id": "rsms",
     "name": "rsms",
-    "count": 145
+    "count": 149
+  },
+  {
+    "id": "rsms-cadson-demak",
+    "name": "rsms, Cadson Demak",
+    "count": 1
   },
   {
     "id": "ruben-luthman",
@@ -3537,7 +3562,7 @@
   {
     "id": "saber-rastikerdar",
     "name": "Saber Rastikerdar",
-    "count": 1
+    "count": 37
   },
   {
     "id": "saber-rastikerdar-saber-rastikerdar-gmail-com",
@@ -3778,6 +3803,11 @@
     "id": "soytutype",
     "name": "Soytutype",
     "count": 6
+  },
+  {
+    "id": "sp-joaillerie",
+    "name": "SP Joaillerie",
+    "count": 2
   },
   {
     "id": "spike-st",
@@ -4130,6 +4160,11 @@
     "count": 6
   },
   {
+    "id": "the-senklot-project-authors",
+    "name": "The Senklot Project Authors",
+    "count": 2
+  },
+  {
     "id": "the-solvik-project-authors",
     "name": "The Solvik Project Authors",
     "count": 14
@@ -4345,6 +4380,11 @@
     "count": 20
   },
   {
+    "id": "typobold",
+    "name": "Typobold",
+    "count": 4
+  },
+  {
     "id": "typodesign-lab-inc",
     "name": "TypoDesign Lab.inc.",
     "count": 1
@@ -4367,6 +4407,11 @@
   {
     "id": "u-0c7553d42261",
     "name": "조선일보사",
+    "count": 1
+  },
+  {
+    "id": "u-1e9f720f46ce",
+    "name": "손진식",
     "count": 1
   },
   {
@@ -4857,7 +4902,7 @@
   {
     "id": "未知品牌",
     "name": "未知品牌",
-    "count": 1200
+    "count": 1288
   },
   {
     "id": "栗壳字库",
