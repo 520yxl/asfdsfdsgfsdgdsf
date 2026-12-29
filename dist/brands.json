@@ -230,6 +230,11 @@
     "count": 1
   },
   {
+    "id": "almost",
+    "name": "almost",
+    "count": 6
+  },
+  {
     "id": "aluck",
     "name": "aluck",
     "count": 8
@@ -563,6 +568,11 @@
     "id": "bbox-type-gmbh",
     "name": "bBox Type GmbH",
     "count": 18
+  },
+  {
+    "id": "beaconhouse-group",
+    "name": "Beaconhouse Group",
+    "count": 1
   },
   {
     "id": "beamseree",
@@ -940,9 +950,19 @@
     "count": 2
   },
   {
+    "id": "copyright-2016-2025-by-stefan-peev-all-rights-reserved",
+    "name": "Copyright 2016-2025 by Stefan Peev. All rights reserved.",
+    "count": 1
+  },
+  {
     "id": "copyright-c-2025-thoms-liu",
     "name": "Copyright (c) 2025 Thoms Liu",
     "count": 3
+  },
+  {
+    "id": "copyright-stefan-peev-2016",
+    "name": "Copyright Stefan Peev, 2016",
+    "count": 1
   },
   {
     "id": "corey-hu",
@@ -1342,7 +1362,7 @@
   {
     "id": "eli-heuer",
     "name": "Eli Heuer",
-    "count": 3
+    "count": 4
   },
   {
     "id": "emre-parlak",
@@ -1357,7 +1377,7 @@
   {
     "id": "erik-kennedy",
     "name": "Erik Kennedy",
-    "count": 18
+    "count": 20
   },
   {
     "id": "ershou-xiaoxi-press",
@@ -1833,6 +1853,16 @@
     "id": "houzun",
     "name": "Houzun",
     "count": 2
+  },
+  {
+    "id": "hovr-studio",
+    "name": "hovr.studio",
+    "count": 2
+  },
+  {
+    "id": "hovr-type",
+    "name": "hovr.type",
+    "count": 4
   },
   {
     "id": "howlingfounts",
@@ -2550,6 +2580,11 @@
     "count": 4
   },
   {
+    "id": "lokal-container-tipografi",
+    "name": "Lokal Container Tipografi",
+    "count": 1
+  },
+  {
     "id": "lorchin-sans",
     "name": "Lorchin Sans",
     "count": 2
@@ -2877,7 +2912,7 @@
   {
     "id": "monotype-imaging-inc",
     "name": "Monotype Imaging Inc.",
-    "count": 397
+    "count": 399
   },
   {
     "id": "monotype-imaging-inc-delve-fonts-llc",
@@ -3002,7 +3037,7 @@
   {
     "id": "nbr-bastien-sozeau",
     "name": "NBR — Bastien Sozeau",
-    "count": 9
+    "count": 10
   },
   {
     "id": "ndiscover",
@@ -3607,7 +3642,7 @@
   {
     "id": "robert-e-leuschke",
     "name": "Robert E. Leuschke",
-    "count": 142
+    "count": 146
   },
   {
     "id": "robert-leuschke",
@@ -4460,6 +4495,11 @@
     "count": 1
   },
   {
+    "id": "tuki",
+    "name": "Tuki",
+    "count": 24
+  },
+  {
     "id": "tuniu",
     "name": "tuniu",
     "count": 1
@@ -5057,7 +5097,7 @@
   {
     "id": "未知品牌",
     "name": "未知品牌",
-    "count": 1344
+    "count": 1387
   },
   {
     "id": "栗壳字库",
