@@ -9,7 +9,7 @@
     {
       "code": "zh-Hans",
       "name": "简体中文",
-      "count": 2539
+      "count": 2540
     },
     {
       "code": "zh-Hant",
@@ -19,24 +19,24 @@
     {
       "code": "en",
       "name": "英语",
-      "count": 17716
+      "count": 17861
     },
     {
       "code": "ko",
       "name": "韩语",
-      "count": 591
+      "count": 592
     }
   ],
   "scripts": [
     {
       "code": "Hebrew",
       "name": "希伯来字母",
-      "count": 1051
+      "count": 1067
     },
     {
       "code": "Latin",
       "name": "拉丁字母",
-      "count": 17665
+      "count": 17807
     },
     {
       "code": "Hiragana-Katakana",
@@ -46,22 +46,22 @@
     {
       "code": "Han",
       "name": "汉字",
-      "count": 5927
+      "count": 5928
     },
     {
       "code": "Cyrillic",
       "name": "西里尔字母",
-      "count": 9121
+      "count": 9165
     },
     {
       "code": "Arabic",
       "name": "阿拉伯字母",
-      "count": 692
+      "count": 703
     },
     {
       "code": "Hangul",
       "name": "韩文",
-      "count": 2163
+      "count": 2166
     }
   ],
   "categories": [
@@ -71,15 +71,15 @@
     },
     {
       "name": "其他",
-      "count": 11253
+      "count": 11359
     },
     {
       "name": "圆体",
-      "count": 276
+      "count": 278
     },
     {
       "name": "宋体",
-      "count": 1317
+      "count": 1324
     },
     {
       "name": "手写体",
@@ -91,11 +91,11 @@
     },
     {
       "name": "艺术体",
-      "count": 185
+      "count": 187
     },
     {
       "name": "黑体",
-      "count": 4367
+      "count": 4395
     }
   ],
   "weights": [
@@ -201,6 +201,10 @@
     },
     {
       "value": 443,
+      "label": "Regular"
+    },
+    {
+      "value": 445,
       "label": "Regular"
     },
     {
@@ -552,6 +556,11 @@
       "count": 8
     },
     {
+      "id": "akira-ohta",
+      "name": "Akira Ohta",
+      "count": 2
+    },
+    {
       "id": "alan",
       "name": "Alan",
       "count": 1
@@ -699,7 +708,7 @@
     {
       "id": "andreas-rudolph",
       "name": "Andreas Rudolph",
-      "count": 1
+      "count": 3
     },
     {
       "id": "andres-torresi",
@@ -845,6 +854,11 @@
       "id": "artakana",
       "name": "artakana",
       "count": 1
+    },
+    {
+      "id": "aryan-gupta",
+      "name": "Aryan Gupta",
+      "count": 2
     },
     {
       "id": "ascender-corporation",
@@ -1037,6 +1051,11 @@
       "count": 4
     },
     {
+      "id": "borbalo-kj-group",
+      "name": "Borbalo (KJ Group)",
+      "count": 4
+    },
+    {
       "id": "borna-izadpanah",
       "name": "Borna Izadpanah",
       "count": 1
@@ -1070,6 +1089,11 @@
       "id": "brandswot-consultancy",
       "name": "BRANDSWOT Consultancy",
       "count": 2
+    },
+    {
+      "id": "breadcrumb-studio",
+      "name": "BreadCrumb Studio",
+      "count": 1
     },
     {
       "id": "brenda-gallo",
@@ -1192,9 +1216,19 @@
       "count": 33
     },
     {
+      "id": "cau-project",
+      "name": "Cau Project",
+      "count": 4
+    },
+    {
       "id": "chaosmos-studio",
       "name": "Chaosmos Studio",
       "count": 14
+    },
+    {
+      "id": "charlie-champanhet",
+      "name": "Charlie Champanhet",
+      "count": 2
     },
     {
       "id": "cheerlights",
@@ -1255,6 +1289,11 @@
       "id": "claus-eggers-s-rensen",
       "name": "Claus Eggers Sørensen",
       "count": 37
+    },
+    {
+      "id": "cocart-headless",
+      "name": "CoCart Headless",
+      "count": 4
     },
     {
       "id": "cockatrice-digital",
@@ -1467,6 +1506,11 @@
       "count": 1
     },
     {
+      "id": "daniil-hayrapetyan",
+      "name": "Daniil Hayrapetyan",
+      "count": 4
+    },
+    {
       "id": "dario-manuel-muhafara",
       "name": "Dario Manuel Muhafara",
       "count": 9
@@ -1529,7 +1573,7 @@
     {
       "id": "demir-s-rmeli",
       "name": "Demir Sürmeli",
-      "count": 1
+      "count": 2
     },
     {
       "id": "denis-masharov",
@@ -1599,6 +1643,16 @@
     {
       "id": "dominik-j-ger",
       "name": "Dominik Jáger",
+      "count": 1
+    },
+    {
+      "id": "doordarius",
+      "name": "DoorDarius",
+      "count": 1
+    },
+    {
+      "id": "doruk-aktun",
+      "name": "Doruk Aktun",
       "count": 1
     },
     {
@@ -1714,7 +1768,7 @@
     {
       "id": "eli-heuer",
       "name": "Eli Heuer",
-      "count": 1
+      "count": 3
     },
     {
       "id": "emre-parlak",
@@ -1750,6 +1804,11 @@
       "id": "etcetera-type-company",
       "name": "Etcetera Type Company",
       "count": 32
+    },
+    {
+      "id": "ethan-lam",
+      "name": "Ethan Lam",
+      "count": 2
     },
     {
       "id": "evil-martians",
@@ -1992,6 +2051,11 @@
       "count": 2
     },
     {
+      "id": "gatilab",
+      "name": "Gatilab",
+      "count": 2
+    },
+    {
       "id": "gefyra-studio",
       "name": "GEFYRA studio",
       "count": 1
@@ -2040,6 +2104,11 @@
       "id": "glyphline",
       "name": "Glyphline",
       "count": 1
+    },
+    {
+      "id": "goldstein-press-foundry-goldsteinpress-com",
+      "name": "Goldstein Press Foundry (goldsteinpress.com)",
+      "count": 6
     },
     {
       "id": "google",
@@ -2392,6 +2461,11 @@
       "count": 3
     },
     {
+      "id": "jang",
+      "name": "JANG",
+      "count": 2
+    },
+    {
       "id": "jason-kottke",
       "name": "Jason Kottke",
       "count": 4
@@ -2520,6 +2594,11 @@
       "id": "jonny-pinhorn",
       "name": "Jonny Pinhorn",
       "count": 2
+    },
+    {
+      "id": "jordan-newell",
+      "name": "Jordan Newell",
+      "count": 1
     },
     {
       "id": "jose-maria-ribagorda",
@@ -2767,6 +2846,11 @@
       "count": 2
     },
     {
+      "id": "kucuks",
+      "name": "Kucuks",
+      "count": 2
+    },
+    {
       "id": "kyrylo-tkachov-marchela-mozhyna-serhii-makarenko-maria-weinstein-zakhar-kryvoshyya",
       "name": "Kyrylo Tkachov, Marchela Mozhyna, Serhii Makarenko, Maria Weinstein, Zakhar Kryvoshyya",
       "count": 18
@@ -2810,6 +2894,11 @@
       "id": "lbk",
       "name": "LBK",
       "count": 3
+    },
+    {
+      "id": "lei-yutian",
+      "name": "Lei Yutian",
+      "count": 13
     },
     {
       "id": "lemi-creation-lemi-font",
@@ -2987,6 +3076,11 @@
       "count": 4
     },
     {
+      "id": "manaletters",
+      "name": "Manaletters",
+      "count": 1
+    },
+    {
       "id": "mangu-purty",
       "name": "Mangu Purty",
       "count": 1
@@ -3107,6 +3201,11 @@
       "count": 1
     },
     {
+      "id": "michael-wallner",
+      "name": "Michael Wallner",
+      "count": 2
+    },
+    {
       "id": "microsoft",
       "name": "Microsoft",
       "count": 1
@@ -3120,6 +3219,11 @@
       "id": "miguel-hernandez",
       "name": "Miguel Hernandez",
       "count": 3
+    },
+    {
+      "id": "miguel-medina-untopic-com",
+      "name": "Miguel Medina - Untopic.com",
+      "count": 1
     },
     {
       "id": "miinona-design-studio",
@@ -3155,6 +3259,11 @@
       "id": "mixfont-llc-type-innovations-inc",
       "name": "Mixfont LLC, Type Innovations Inc.",
       "count": 1
+    },
+    {
+      "id": "mkl",
+      "name": "MKL",
+      "count": 2
     },
     {
       "id": "mobile-telecommunications-company-zain-2024",
@@ -3239,6 +3348,11 @@
     {
       "id": "moyogo",
       "name": "moyogo",
+      "count": 1
+    },
+    {
+      "id": "mozole-studio",
+      "name": "Mozole Studio",
       "count": 1
     },
     {
@@ -3370,6 +3484,11 @@
       "id": "nicole-fally",
       "name": "Nicole Fally",
       "count": 10
+    },
+    {
+      "id": "nidheesh-vakharia",
+      "name": "Nidheesh Vakharia",
+      "count": 1
     },
     {
       "id": "niepodlegla-2018",
@@ -3617,6 +3736,11 @@
       "count": 3
     },
     {
+      "id": "parley-neurotech",
+      "name": "Parley Neurotech",
+      "count": 2
+    },
+    {
       "id": "partech-systems-limited",
       "name": "Partech Systems Limited",
       "count": 2
@@ -3652,6 +3776,11 @@
       "count": 1
     },
     {
+      "id": "pesar-e-steve",
+      "name": "Pesar-e Steve",
+      "count": 3
+    },
+    {
       "id": "phil-gear",
       "name": "Phil Gear",
       "count": 7
@@ -3665,6 +3794,11 @@
       "id": "pitagon",
       "name": "Pitagon",
       "count": 7
+    },
+    {
+      "id": "piyush-kumar",
+      "name": "Piyush Kumar",
+      "count": 4
     },
     {
       "id": "pkj-l",
@@ -3684,7 +3818,7 @@
     {
       "id": "playbeing",
       "name": "Playbeing",
-      "count": 45
+      "count": 46
     },
     {
       "id": "plomb-type",
@@ -4049,7 +4183,7 @@
     {
       "id": "schibsted-asa",
       "name": "Schibsted ASA",
-      "count": 16
+      "count": 17
     },
     {
       "id": "sebastian-kosch",
@@ -4367,6 +4501,11 @@
       "count": 1
     },
     {
+      "id": "tabuna-sans-project",
+      "name": "Tabuna Sans Project",
+      "count": 1
+    },
+    {
       "id": "tae-system-typefaces-co",
       "name": "TAE System & Typefaces Co.",
       "count": 2
@@ -4524,12 +4663,17 @@
     {
       "id": "the-letterwell-project-authors",
       "name": "The Letterwell Project Authors",
-      "count": 4
+      "count": 8
     },
     {
       "id": "the-limn-sans-project-authors",
       "name": "The Limn Sans Project Authors",
       "count": 9
+    },
+    {
+      "id": "the-lunar-sans-project-authors",
+      "name": "The Lunar Sans Project Authors",
+      "count": 2
     },
     {
       "id": "the-miranda-sans-project",
@@ -4657,6 +4801,11 @@
       "count": 1
     },
     {
+      "id": "tintanegra-foundry",
+      "name": "Tintanegra Foundry",
+      "count": 2
+    },
+    {
       "id": "tipo",
       "name": "Tipo",
       "count": 2
@@ -4690,6 +4839,11 @@
       "id": "tokotype-trafiko",
       "name": "Tokotype / Trafiko",
       "count": 16
+    },
+    {
+      "id": "tom-bigelajzen",
+      "name": "Tom Bigelajzen",
+      "count": 1
     },
     {
       "id": "tom-creighton",
@@ -4982,6 +5136,11 @@
       "count": 3
     },
     {
+      "id": "wacana-type",
+      "name": "Wacana Type",
+      "count": 1
+    },
+    {
       "id": "walven",
       "name": "Walven",
       "count": 2
@@ -5019,7 +5178,7 @@
     {
       "id": "wordmark-vercel-mark-davis-andr-s-briganti",
       "name": "WORDMARK, Vercel, Mark Davis, Andrés Briganti",
-      "count": 1
+      "count": 2
     },
     {
       "id": "www-chuangkit-com",
@@ -5324,7 +5483,7 @@
     {
       "id": "未知品牌",
       "name": "未知品牌",
-      "count": 1288
+      "count": 1344
     },
     {
       "id": "栗壳字库",
