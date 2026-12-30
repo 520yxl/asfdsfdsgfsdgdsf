@@ -627,7 +627,7 @@
   {
     "id": "bolt-cutter-type",
     "name": "Bolt Cutter Type",
-    "count": 3
+    "count": 5
   },
   {
     "id": "bonjour-monde",
@@ -2382,7 +2382,7 @@
   {
     "id": "kief-type-foundry",
     "name": "Kief Type Foundry",
-    "count": 7
+    "count": 16
   },
   {
     "id": "kief-type-foundry-accademia-di-belle-arti-di-urbino",
@@ -3320,6 +3320,11 @@
     "count": 10
   },
   {
+    "id": "pandion",
+    "name": "Pandion",
+    "count": 1
+  },
+  {
     "id": "pangmenzhengdao",
     "name": "",
     "count": 7
@@ -4002,7 +4007,7 @@
   {
     "id": "stefan-schmidt-art",
     "name": "Stefan Schmidt Art",
-    "count": 20
+    "count": 80
   },
   {
     "id": "steinberg-daniel-benjamin-miller",
@@ -4298,6 +4303,11 @@
     "id": "the-northern-block-ltd",
     "name": "The Northern Block Ltd.",
     "count": 5
+  },
+  {
+    "id": "the-open-metric-fonts-authors",
+    "name": "The Open Metric Fonts Authors",
+    "count": 189
   },
   {
     "id": "the-orlo-project-authors",
@@ -5097,7 +5107,7 @@
   {
     "id": "未知品牌",
     "name": "未知品牌",
-    "count": 1387
+    "count": 1408
   },
   {
     "id": "栗壳字库",

@@ -19,7 +19,7 @@
     {
       "code": "en",
       "name": "英语",
-      "count": 17954
+      "count": 18236
     },
     {
       "code": "ko",
@@ -31,12 +31,12 @@
     {
       "code": "Hebrew",
       "name": "希伯来字母",
-      "count": 1071
+      "count": 1140
     },
     {
       "code": "Latin",
       "name": "拉丁字母",
-      "count": 17900
+      "count": 18182
     },
     {
       "code": "Hiragana-Katakana",
@@ -51,12 +51,12 @@
     {
       "code": "Cyrillic",
       "name": "西里尔字母",
-      "count": 9187
+      "count": 9354
     },
     {
       "code": "Arabic",
       "name": "阿拉伯字母",
-      "count": 704
+      "count": 762
     },
     {
       "code": "Hangul",
@@ -71,7 +71,7 @@
     },
     {
       "name": "其他",
-      "count": 11415
+      "count": 11669
     },
     {
       "name": "圆体",
@@ -79,7 +79,7 @@
     },
     {
       "name": "宋体",
-      "count": 1324
+      "count": 1328
     },
     {
       "name": "手写体",
@@ -91,11 +91,11 @@
     },
     {
       "name": "艺术体",
-      "count": 206
+      "count": 210
     },
     {
       "name": "黑体",
-      "count": 4413
+      "count": 4433
     }
   ],
   "weights": [
@@ -1053,7 +1053,7 @@
     {
       "id": "bolt-cutter-type",
       "name": "Bolt Cutter Type",
-      "count": 3
+      "count": 5
     },
     {
       "id": "bonjour-monde",
@@ -2808,7 +2808,7 @@
     {
       "id": "kief-type-foundry",
       "name": "Kief Type Foundry",
-      "count": 7
+      "count": 16
     },
     {
       "id": "kief-type-foundry-accademia-di-belle-arti-di-urbino",
@@ -3746,6 +3746,11 @@
       "count": 10
     },
     {
+      "id": "pandion",
+      "name": "Pandion",
+      "count": 1
+    },
+    {
       "id": "pangmenzhengdao",
       "name": "",
       "count": 7
@@ -4428,7 +4433,7 @@
     {
       "id": "stefan-schmidt-art",
       "name": "Stefan Schmidt Art",
-      "count": 20
+      "count": 80
     },
     {
       "id": "steinberg-daniel-benjamin-miller",
@@ -4724,6 +4729,11 @@
       "id": "the-northern-block-ltd",
       "name": "The Northern Block Ltd.",
       "count": 5
+    },
+    {
+      "id": "the-open-metric-fonts-authors",
+      "name": "The Open Metric Fonts Authors",
+      "count": 189
     },
     {
       "id": "the-orlo-project-authors",
@@ -5523,7 +5533,7 @@
     {
       "id": "未知品牌",
       "name": "未知品牌",
-      "count": 1387
+      "count": 1408
     },
     {
       "id": "栗壳字库",

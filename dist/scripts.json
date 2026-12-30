@@ -2,12 +2,12 @@
   {
     "code": "Hebrew",
     "name": "希伯来字母",
-    "count": 1071
+    "count": 1140
   },
   {
     "code": "Latin",
     "name": "拉丁字母",
-    "count": 17900
+    "count": 18182
   },
   {
     "code": "Hiragana-Katakana",
@@ -22,12 +22,12 @@
   {
     "code": "Cyrillic",
     "name": "西里尔字母",
-    "count": 9187
+    "count": 9354
   },
   {
     "code": "Arabic",
     "name": "阿拉伯字母",
-    "count": 704
+    "count": 762
   },
   {
     "code": "Hangul",
