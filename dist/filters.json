@@ -19,7 +19,7 @@
     {
       "code": "en",
       "name": "英语",
-      "count": 18256
+      "count": 18285
     },
     {
       "code": "ko",
@@ -31,12 +31,12 @@
     {
       "code": "Hebrew",
       "name": "希伯来字母",
-      "count": 1140
+      "count": 1142
     },
     {
       "code": "Latin",
       "name": "拉丁字母",
-      "count": 18202
+      "count": 18231
     },
     {
       "code": "Hiragana-Katakana",
@@ -51,12 +51,12 @@
     {
       "code": "Cyrillic",
       "name": "西里尔字母",
-      "count": 9374
+      "count": 9402
     },
     {
       "code": "Arabic",
       "name": "阿拉伯字母",
-      "count": 762
+      "count": 763
     },
     {
       "code": "Hangul",
@@ -71,7 +71,7 @@
     },
     {
       "name": "其他",
-      "count": 11669
+      "count": 11692
     },
     {
       "name": "圆体",
@@ -79,7 +79,7 @@
     },
     {
       "name": "宋体",
-      "count": 1328
+      "count": 1330
     },
     {
       "name": "手写体",
@@ -95,7 +95,7 @@
     },
     {
       "name": "黑体",
-      "count": 4453
+      "count": 4457
     }
   ],
   "weights": [
@@ -509,6 +509,11 @@
       "id": "adobe",
       "name": "Adobe",
       "count": 456
+    },
+    {
+      "id": "adobe-dmitry-chestnykh",
+      "name": "Adobe, Dmitry Chestnykh",
+      "count": 5
     },
     {
       "id": "adobe-systems-incorporated",
@@ -2271,6 +2276,11 @@
       "count": 1
     },
     {
+      "id": "homielab",
+      "name": "HomieLab",
+      "count": 6
+    },
+    {
       "id": "honglei",
       "name": "SlideFont",
       "count": 10
@@ -3198,7 +3208,7 @@
     {
       "id": "matt-mcinerney-pablo-impallari-rodrigo-fuenzalida",
       "name": "Matt McInerney, Pablo Impallari, Rodrigo Fuenzalida",
-      "count": 24
+      "count": 26
     },
     {
       "id": "matt-mcinerney-pablo-impallari-rodrigo-fuenzalida-brenda-gallo",
@@ -3219,6 +3229,11 @@
       "id": "mckl",
       "name": "MCKL",
       "count": 76
+    },
+    {
+      "id": "mekawy",
+      "name": "Mekawy",
+      "count": 1
     },
     {
       "id": "meredith-mandel-tyler-finck",
@@ -3396,6 +3411,11 @@
       "count": 1
     },
     {
+      "id": "multiport-group-of-companies",
+      "name": "Multiport Group of Companies",
+      "count": 2
+    },
+    {
       "id": "myil",
       "name": "MYIL",
       "count": 18
@@ -3499,6 +3519,11 @@
       "id": "newsreader-math",
       "name": "Newsreader Math",
       "count": 3
+    },
+    {
+      "id": "next-gen-creative-systems",
+      "name": "Next Gen Creative Systems",
+      "count": 4
     },
     {
       "id": "nguyen-type-foundry",
@@ -5533,7 +5558,7 @@
     {
       "id": "未知品牌",
       "name": "未知品牌",
-      "count": 1428
+      "count": 1437
     },
     {
       "id": "栗壳字库",
