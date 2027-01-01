@@ -100,6 +100,11 @@
     "count": 6
   },
   {
+    "id": "aeriform",
+    "name": "Aeriform",
+    "count": 1
+  },
+  {
     "id": "agung-rohmat",
     "name": "Agung Rohmat",
     "count": 1
@@ -440,6 +445,11 @@
     "count": 1
   },
   {
+    "id": "artmaker",
+    "name": "artmaker",
+    "count": 1
+  },
+  {
     "id": "aryan-gupta",
     "name": "Aryan Gupta",
     "count": 2
@@ -478,6 +488,11 @@
     "id": "astigmatic-aoeti",
     "name": "Astigmatic (AOETI)",
     "count": 75
+  },
+  {
+    "id": "atelier-amb-mateo-broillet",
+    "name": "Atelier AMB, Mateo Broillet",
+    "count": 1
   },
   {
     "id": "atelier-national-de-recherche-typographique-anrt",
@@ -597,6 +612,11 @@
   {
     "id": "ben-busby",
     "name": "Ben Busby",
+    "count": 1
+  },
+  {
+    "id": "bengal-fonts",
+    "name": "Bengal Fonts",
     "count": 1
   },
   {
@@ -727,7 +747,7 @@
   {
     "id": "cadson-demak-co-ltd",
     "name": "Cadson Demak Co.,Ltd.",
-    "count": 156
+    "count": 158
   },
   {
     "id": "cadsondemak",
@@ -900,6 +920,16 @@
     "count": 2
   },
   {
+    "id": "codepotro",
+    "name": "Codepotro",
+    "count": 3
+  },
+  {
+    "id": "coleo-studio",
+    "name": "Coleo Studio",
+    "count": 1
+  },
+  {
     "id": "colin-ryan",
     "name": "Colin & Ryan",
     "count": 3
@@ -912,7 +942,7 @@
   {
     "id": "collletttivo",
     "name": "Collletttivo",
-    "count": 29
+    "count": 30
   },
   {
     "id": "colophon-foundry",
@@ -957,6 +987,11 @@
   {
     "id": "copyright-2016-2025-by-stefan-peev-all-rights-reserved",
     "name": "Copyright 2016-2025 by Stefan Peev. All rights reserved.",
+    "count": 1
+  },
+  {
+    "id": "copyright-c-2007-2010-osp-http-osp-kitchen-foundry",
+    "name": "Copyright (c) 2007-2010, OSP (http://osp.kitchen/foundry/)",
     "count": 1
   },
   {
@@ -1355,6 +1390,11 @@
     "count": 80
   },
   {
+    "id": "ekushey",
+    "name": "Ekushey",
+    "count": 3
+  },
+  {
     "id": "element-type",
     "name": "Element Type",
     "count": 2
@@ -1707,7 +1747,7 @@
   {
     "id": "goldstein-press-foundry-goldsteinpress-com",
     "name": "Goldstein Press Foundry (goldsteinpress.com)",
-    "count": 6
+    "count": 7
   },
   {
     "id": "google",
@@ -1783,6 +1823,11 @@
     "id": "haley-fiege-pablo-impallari-brenda-gallo",
     "name": "Haley Fiege, Pablo Impallari, Brenda Gallo",
     "count": 2
+  },
+  {
+    "id": "hammerfonts",
+    "name": "hammerfonts",
+    "count": 1
   },
   {
     "id": "hanchan-type",
@@ -2000,6 +2045,11 @@
     "count": 2
   },
   {
+    "id": "institut-sup-rieur-des-arts-et-du-design-toulouse-isdat",
+    "name": "institut supérieur des arts et du design Toulouse / isdaT",
+    "count": 2
+  },
+  {
     "id": "intel-corporation",
     "name": "Intel Corporation",
     "count": 8
@@ -2107,7 +2157,7 @@
   {
     "id": "jens-kutilek",
     "name": "Jens Kutilek",
-    "count": 7
+    "count": 8
   },
   {
     "id": "jerome-knebusch",
@@ -2662,7 +2712,7 @@
   {
     "id": "made-with-bits-n-picas-by-kreative-software",
     "name": "Made with Bits'n'Picas by Kreative Software",
-    "count": 19
+    "count": 33
   },
   {
     "id": "madtype",
@@ -3155,6 +3205,11 @@
     "count": 1
   },
   {
+    "id": "noah-burney",
+    "name": "Noah Burney",
+    "count": 2
+  },
+  {
     "id": "non-foundry",
     "name": "Non Foundry",
     "count": 2
@@ -3178,6 +3233,11 @@
     "id": "nose",
     "name": "Nose",
     "count": 12
+  },
+  {
+    "id": "novov",
+    "name": "novov",
+    "count": 1
   },
   {
     "id": "nowar-typeface",
@@ -3268,6 +3328,11 @@
     "id": "original-type",
     "name": "Original Type",
     "count": 2
+  },
+  {
+    "id": "osp-from-hammerfonts",
+    "name": "OSP (from Hammerfonts)",
+    "count": 1
   },
   {
     "id": "pablo-cosgaya-dani-raskovsky",
@@ -3493,6 +3558,11 @@
     "id": "production-type",
     "name": "Production Type",
     "count": 74
+  },
+  {
+    "id": "produle",
+    "name": "Produle",
+    "count": 2
   },
   {
     "id": "project-on-chinese-character-studies",
@@ -3957,7 +4027,7 @@
   {
     "id": "smc",
     "name": "SMC",
-    "count": 5
+    "count": 11
   },
   {
     "id": "sol-matas",
@@ -4025,6 +4095,11 @@
     "count": 1
   },
   {
+    "id": "sssuper-io",
+    "name": "SSSUPER.IO",
+    "count": 3
+  },
+  {
     "id": "stairsfor",
     "name": "Stairsfor",
     "count": 8
@@ -4062,7 +4137,7 @@
   {
     "id": "steve-yuu-fontworks-inc",
     "name": "Steve Yuu / Fontworks Inc.",
-    "count": 4
+    "count": 5
   },
   {
     "id": "steveyuu-fontworks-inc",
@@ -4135,8 +4210,18 @@
     "count": 4
   },
   {
+    "id": "swanthanthra-malayalam-computing-http-smc-org-in",
+    "name": "Swanthanthra Malayalam Computing(http://smc.org.in)",
+    "count": 1
+  },
+  {
     "id": "swathanthra-malayalam-computing-smc",
     "name": "Swathanthra Malayalam Computing(SMC)",
+    "count": 1
+  },
+  {
+    "id": "swathanthra-malayalam-computing-smc-http-smc-org-in",
+    "name": "Swathanthra Malayalam Computing(SMC) http://smc.org.in",
     "count": 1
   },
   {
@@ -4260,6 +4345,11 @@
     "count": 1
   },
   {
+    "id": "the-el-ostaa-project-authors",
+    "name": "The El Ostaa Project Authors",
+    "count": 2
+  },
+  {
     "id": "the-fjellrune-project-authors",
     "name": "The Fjellrune Project Authors",
     "count": 1
@@ -4312,6 +4402,11 @@
   {
     "id": "the-limn-sans-project-authors",
     "name": "The Limn Sans Project Authors",
+    "count": 9
+  },
+  {
+    "id": "the-logotype-foundry",
+    "name": "The Logotype Foundry",
     "count": 9
   },
   {
@@ -4737,7 +4832,7 @@
   {
     "id": "velvetyne-type-foundry",
     "name": "Velvetyne Type Foundry",
-    "count": 59
+    "count": 60
   },
   {
     "id": "vercel-andr-s-briganti-guido-ferreyra",
@@ -4787,7 +4882,7 @@
   {
     "id": "vladimir-nikolic",
     "name": "Vladimir Nikolic",
-    "count": 1
+    "count": 2
   },
   {
     "id": "vtf",
@@ -5142,7 +5237,7 @@
   {
     "id": "未知品牌",
     "name": "未知品牌",
-    "count": 1440
+    "count": 1498
   },
   {
     "id": "栗壳字库",
