@@ -7,7 +7,7 @@
   {
     "code": "Latin",
     "name": "拉丁字母",
-    "count": 18231
+    "count": 18239
   },
   {
     "code": "Hiragana-Katakana",
@@ -22,12 +22,12 @@
   {
     "code": "Cyrillic",
     "name": "西里尔字母",
-    "count": 9402
+    "count": 9407
   },
   {
     "code": "Arabic",
     "name": "阿拉伯字母",
-    "count": 763
+    "count": 764
   },
   {
     "code": "Hangul",

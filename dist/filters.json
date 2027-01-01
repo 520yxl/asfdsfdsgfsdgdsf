@@ -19,7 +19,7 @@
     {
       "code": "en",
       "name": "英语",
-      "count": 18285
+      "count": 18293
     },
     {
       "code": "ko",
@@ -36,7 +36,7 @@
     {
       "code": "Latin",
       "name": "拉丁字母",
-      "count": 18231
+      "count": 18239
     },
     {
       "code": "Hiragana-Katakana",
@@ -51,12 +51,12 @@
     {
       "code": "Cyrillic",
       "name": "西里尔字母",
-      "count": 9402
+      "count": 9407
     },
     {
       "code": "Arabic",
       "name": "阿拉伯字母",
-      "count": 763
+      "count": 764
     },
     {
       "code": "Hangul",
@@ -71,7 +71,7 @@
     },
     {
       "name": "其他",
-      "count": 11692
+      "count": 11700
     },
     {
       "name": "圆体",
@@ -3403,7 +3403,12 @@
     {
       "id": "mozole-studio",
       "name": "Mozole Studio",
-      "count": 1
+      "count": 2
+    },
+    {
+      "id": "mrps",
+      "name": "MRPS",
+      "count": 2
     },
     {
       "id": "multiport",
@@ -4866,6 +4871,11 @@
       "count": 2
     },
     {
+      "id": "tidegrid-mono-project",
+      "name": "Tidegrid Mono project",
+      "count": 2
+    },
+    {
       "id": "tinghao-hu",
       "name": "Tinghao Hu",
       "count": 1
@@ -5558,7 +5568,7 @@
     {
       "id": "未知品牌",
       "name": "未知品牌",
-      "count": 1437
+      "count": 1440
     },
     {
       "id": "栗壳字库",
